@@ -40,7 +40,7 @@
    "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
    "link_status": "ok",
-   "audit_note": "PW pass Nov 9, 2026: PLHA formula rules are silent on prevailing wage; changed true to unclear. Deadline refresh November 10, 2026: State and Local Funds page says PLHA is allocated through the annual Affordable Housing NOFA and shows the December 7, 2026 deadline; the FY 2027/28 NOFA PDF does not mention PLHA.",
+   "audit_note": "PW pass Nov 9, 2026: PLHA formula rules are silent on prevailing wage; changed true to unclear. Deadline refresh November 10, 2026: State and Local Funds page says PLHA is allocated through the annual Affordable Housing NOFA and shows the December 7, 2026 deadline; the FY 2027/28 NOFA PDF does not mention PLHA. Deadline refresh November 11, 2026: County pages (civicplus origin host) and FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM via City Data Services; no extension or addendum posted as of this check; NOFA, FAQs (October 21, 2026 TA meeting) and full 2027/28 Housing Guidelines PDF mention only CDBG-Housing, HOME and Measure X and contain no reference to PLHA, and no County statement on its inclusion was found, so confirm with DCD.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. HCD 2024-2028 PLHA Formula Guidelines and Formula Allocation NOFA contain no prevailing wage provision, and the County guidelines leave state prevailing wage to the developer. https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/plha/2024-2028-plha-formula-guidelines.pdf ; https://ca-contracostacounty3.civicplus.com/DocumentCenter/View/93026/2027-28-Housing-Guidelines---Entire-Document-Large-PDF"
   }
@@ -84,7 +84,7 @@
    "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
    "link_status": "ok",
-   "audit_note": "NC audit Nov 10, 2026: Housing Element confirms Richmond opted for the County to receive its HUD share and that the County administers CDBG, HOME and Housing Choice Vouchers for Richmond (Hacienda CDBG rehab, 1,700 vouchers objective); County HOME and CDBG page and CDBG page (civicplus origin host) confirm the Urban County definition and December 7, 2026 deadlines. program_name and administering_agency still describe a Richmond-run program; recommend renaming to a pointer record or merging into the County records. Manual edit Nov 10, 2026: converted to a pointer record (name, agency, award text) referencing 62fad77d98 and 7b49041303. Deadline refresh November 10, 2026: County HOME and CDBG page, the FY 2027/28 NOFA PDF and the Consortium CDBG and ESG timeline on the Antioch Community Grants page still show December 7, 2026.",
+   "audit_note": "NC audit Nov 10, 2026: Housing Element confirms Richmond opted for the County to receive its HUD share and that the County administers CDBG, HOME and Housing Choice Vouchers for Richmond (Hacienda CDBG rehab, 1,700 vouchers objective); County HOME and CDBG page and CDBG page (civicplus origin host) confirm the Urban County definition and December 7, 2026 deadlines. program_name and administering_agency still describe a Richmond-run program; recommend renaming to a pointer record or merging into the County records. Manual edit Nov 10, 2026: converted to a pointer record (name, agency, award text) referencing 62fad77d98 and 7b49041303. Deadline refresh November 10, 2026: County HOME and CDBG page, the FY 2027/28 NOFA PDF and the Consortium CDBG and ESG timeline on the Antioch Community Grants page still show December 7, 2026. Deadline refresh November 11, 2026: County pages (civicplus origin host) and FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM via City Data Services; no extension or addendum posted as of this check; Consortium timeline on the Antioch Community Grants page also shows December 7, 2026.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C))."
   }
@@ -103,7 +103,7 @@
    "program_name": "Walnut Creek CDBG entitlement, Community Services Grant and Homeless Services Fund (Contra Costa Consortium three-year cycle)",
    "administering_agency": "City of Walnut Creek Housing Division (Housing and Community Service Grants); contact brynen@walnutcreekca.gov",
    "funding_type": "grant",
-   "typical_award_size": "Walnut Creek is a CDBG entitlement city in the Contra Costa HOME Consortium. The 2025-2029 Consolidated Plan estimates $2.12 million in federal resources over five years (PY 2025-26 CDBG entitlement estimated around $350,000 to $400,000) plus $4.14 million in general and local funds through the Community Services Grant and Homeless Services Fund; the five-year goal table programs CDBG of $100,000 to $500,000 per goal with $500,000 of local funds per year for several goals and $2.5 million for affordable housing (AH-1). Historically the City sets aside part of CDBG for the Home Rehabilitation Loan and Emergency Grant Program. Awards are competitive on the Consortium's two- and three-year cycle; the FY 2027/28 to 2029/30 NOFA was released October 15, 2026.",
+   "typical_award_size": "Walnut Creek is a CDBG entitlement city in the Contra Costa HOME Consortium. FY 2026/27 (PY 2026-27) CDBG award $400,232 (FY 2025/26 $401,430), split by federal caps: $80,046 administration, $60,035 public services, $260,151 economic development, public facilities and housing. The City's Community Grant Program totals $1,050,232 for FY 2026/27 with local and state money: Community Services Grant $100,000, Homeless Services Grant $70,000, Measure O $250,000 (CORE outreach), General Fund $80,000 (school crisis counselors) and Prohousing Incentive Program $150,000; the City's PLHA grants that had funded homeless services are not available for FY 2026/27. The only housing activity funded is Habitat for Humanity home rehabilitation (about $82,350). The 2025-2029 Consolidated Plan estimates $2.12 million in federal resources over five years plus $4.14 million in general and local funds and programs $2.5 million for affordable housing (AH-1). FY 2025/26 was a competitive application year and FY 2026/27 a renewal year; the Consortium NOFA for the next three-year cycle was released October 15, 2026.",
    "per_unit_cap": "None published.",
    "affordability_requirement": "CDBG 80% AMI national objective; Walnut Creek has nine low and moderate income block groups (census tracts 3390.01, 3400.01, 3511.01 to 3511.05) prioritized for area-benefit activities.",
    "eligible_project_types": [
@@ -115,8 +115,8 @@
    "application_cycle": "annual NOFA",
    "next_deadline": "Consortium applications due December 7, 2026 at 5:00 PM via City Data Services; Walnut Creek Council adopts its PY 2027-28 Annual Action Plan in May 2027 (the PY 2026-27 plan hearing was May 5, 2026).",
    "prevailing_wage_trigger": "true",
-   "layering_notes": "Walnut Creek's CDBG is small (under $500,000 a year) and mostly funds services and rehab; for development, the City's Local Housing Trust Fund RFP (separate record) and County HOME or Measure X (county records) carry the weight, with HOME requests filed through the same Consortium application the County administers. Davis-Bacon applies to CDBG-assisted projects of 8 or more units. Consolidated Plan read from the County-hosted copy (source_url); Consortium NOFA dates and the Walnut Creek contact were read on the City of Antioch's Community Grants page (https://ca-antioch.civicplus.com/993/Community-Grants) because walnutcreekca.gov returns 403.",
-   "source_url": "https://www.contracosta.ca.gov/DocumentCenter/View/86762/WC-Strategic-Plan-Draft",
+   "layering_notes": "Walnut Creek's CDBG is small (about $400,000 a year) and mostly funds services, job training and owner-occupied rehab; for development, the City's Local Housing Trust Fund RFP (separate record) and County HOME or Measure X (county records) carry the weight, with HOME requests filed through the same Consortium application the County administers. Davis-Bacon applies to CDBG-assisted projects of 8 or more units. walnutcreekca.gov still returns 403 (Akamai) to scripts; award figures were read in the City's May 5, 2026 Council agenda report on the City's Granicus portal (walnutcreek.granicus.com, source_url), and Consortium NOFA dates and the Walnut Creek contact on the City of Antioch's Community Grants page (https://ca-antioch.civicplus.com/993/Community-Grants).",
+   "source_url": "https://walnutcreek.granicus.com/MetaViewer.php?view_id=12&clip_id=5378&meta_id=353466",
    "record_id": "4d562727d9",
    "cycle_notes": "three-year cycle; applications due December 7, 2026",
    "eligible_project_detail": [
@@ -127,10 +127,9 @@
    ],
    "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
-   "link_status": "ok",
-   "last_audited": "2026-11-10",
+   "last_audited": "2026-11-15",
    "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C)).",
-   "audit_note": "Deadline refresh November 10, 2026: Consortium timeline on the Antioch and Concord Community Grants pages still shows applications due December 7, 2026 at 5:00 PM; walnutcreekca.gov not checked (403 in earlier passes)."
+   "audit_note": "Recheck November 15, 2026: walnutcreekca.gov still 403 (Akamai Access Denied) to curl and WebFetch with browser headers; the City's official Granicus agenda portal opens, and the May 5, 2026 Council agenda report and FY27 Funding Plan confirm the CDBG entitlement ($400,232 for FY 2026/27), local Community Services Grant ($100,000) and Homeless Services Grant ($70,000), and the May Action Plan hearing; source_url moved to that report. Consortium deadline of December 7, 2026 at 5:00 PM reconfirmed on the Antioch Community Grants page; no Walnut Creek page states it directly."
   }
  },
  {
@@ -166,7 +165,7 @@
    "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
    "link_status": "ok",
-   "audit_note": "PW pass Nov 9, 2026: no program rule for the in-lieu fee fund; changed true to unclear. Deadline refresh November 10, 2026: State and Local Funds page shows the FY 2027/28 NOFA schedule with applications due December 7, 2026; the NOFA PDF does not mention in-lieu fees.",
+   "audit_note": "PW pass Nov 9, 2026: no program rule for the in-lieu fee fund; changed true to unclear. Deadline refresh November 10, 2026: State and Local Funds page shows the FY 2027/28 NOFA schedule with applications due December 7, 2026; the NOFA PDF does not mention in-lieu fees. Deadline refresh November 11, 2026: County pages (civicplus origin host) and FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM via City Data Services; no extension or addendum posted as of this check; NOFA, FAQs (October 21, 2026 TA meeting) and full 2027/28 Housing Guidelines PDF mention only CDBG-Housing, HOME and Measure X and contain no reference to in-lieu fees, and no County statement on its inclusion was found, so confirm with DCD; State and Local Funds page still says in-lieu fees are allocated through the annual NOFA.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. Contra Costa County FY 2027/28 Affordable Housing Program Guidelines section 8.6 leave state prevailing wage to the developer (developers must determine whether state prevailing wage applies and register the project); only federal Davis-Bacon is stated (HOME 12+ assisted units, CDBG 8+ units). Below-market loans to projects with 40% of units at 80% AMI for 20 years are exempt under 1720(c)(5)(E) unless the program requires otherwise. https://ca-contracostacounty3.civicplus.com/DocumentCenter/View/93026/2027-28-Housing-Guidelines---Entire-Document-Large-PDF"
   }
@@ -209,12 +208,12 @@
     "supportive housing",
     "homeownership"
    ],
-   "next_deadline_date": "2026-11-23",
+   "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
    "link_status": "blocked",
    "prevailing_wage_basis": "FY 2027/28 Affordable Housing Program Guidelines Section 8.4: Davis-Bacon applies when there are more than 11 HOME-assisted units, and CDBG triggers Davis-Bacon in housing projects of 8 or more total units; state prevailing wage is the developer's responsibility to determine (Section 8.6).",
    "last_audited": "2026-11-10",
-   "audit_note": "Deadline refresh November 10, 2026: County HOME and CDBG page and the FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM; no extension or addendum posted."
+   "audit_note": "Deadline refresh November 10, 2026: County HOME and CDBG page and the FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM; no extension or addendum posted. Deadline refresh November 11, 2026: County pages (civicplus origin host) and FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM via City Data Services; no extension or addendum posted as of this check; technical questions still due November 23, 2026 by 5:00 PM and posted November 25, 2026 (page text also says posted by 5:00 PM on Wednesday November 23, a typo); FAQs from October 21, 2026 TA meeting posted, no date change."
   }
  },
  {
@@ -254,7 +253,7 @@
    "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
    "link_status": "ok",
-   "audit_note": "PW pass Nov 9, 2026: no Summer Lake fund rule found; changed true to unclear. Deadline refresh November 10, 2026: County State and Local Funds page and the FY 2027/28 NOFA PDF still show applications due December 7, 2026; the NOFA does not mention the Summer Lake fund.",
+   "audit_note": "PW pass Nov 9, 2026: no Summer Lake fund rule found; changed true to unclear. Deadline refresh November 10, 2026: County State and Local Funds page and the FY 2027/28 NOFA PDF still show applications due December 7, 2026; the NOFA does not mention the Summer Lake fund. Deadline refresh November 11, 2026: County pages (civicplus origin host) and FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM via City Data Services; no extension or addendum posted as of this check; NOFA, FAQs (October 21, 2026 TA meeting) and full 2027/28 Housing Guidelines PDF mention only CDBG-Housing, HOME and Measure X and contain no reference to the Summer Lake fund, and no County statement on its inclusion was found, so confirm with DCD.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. Contra Costa County FY 2027/28 Affordable Housing Program Guidelines section 8.6 leave state prevailing wage to the developer (developers must determine whether state prevailing wage applies and register the project); only federal Davis-Bacon is stated (HOME 12+ assisted units, CDBG 8+ units). Below-market loans to projects with 40% of units at 80% AMI for 20 years are exempt under 1720(c)(5)(E) unless the program requires otherwise. https://ca-contracostacounty3.civicplus.com/DocumentCenter/View/93026/2027-28-Housing-Guidelines---Entire-Document-Large-PDF"
   }
@@ -297,7 +296,7 @@
    "deadline_check": "future_date",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C)).",
-   "audit_note": "Deadline refresh November 10, 2026: Concord Community Grants page and the Antioch Community Grants page (Consortium timeline) still show applications due December 7, 2026 by 5:00 PM."
+   "audit_note": "Deadline refresh November 10, 2026: Concord Community Grants page and the Antioch Community Grants page (Consortium timeline) still show applications due December 7, 2026 by 5:00 PM. Deadline refresh November 11, 2026: Concord Community Grants page says applications due in City Data Services by Monday, December 7, 2026 by 5pm, and Antioch Consortium timeline still shows December 7, 2026."
   }
  },
  {
@@ -341,7 +340,7 @@
    "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
    "link_status": "ok",
-   "audit_note": "Tier 4 spot check November 8, 2026: Community Grants page matches estimated CDBG $850,000, PLHA $350,000 and Housing Successor $500,000, NOFA release October 15, 2026, deadline December 7, 2026 at 5:00 PM via City Data Services, funds effective July 1, 2027. prevailing_wage_trigger true has no prevailing_wage_basis; the likely basis is CDBG Davis-Bacon at 8 or more assisted units, which should be cited. Deadline refresh November 10, 2026: Antioch Community Grants page Key Timeline still shows NOFA release October 15, 2026 and submission deadline Monday December 7, 2026; an older section on the same page still reads Date To Be Announced.",
+   "audit_note": "Tier 4 spot check November 8, 2026: Community Grants page matches estimated CDBG $850,000, PLHA $350,000 and Housing Successor $500,000, NOFA release October 15, 2026, deadline December 7, 2026 at 5:00 PM via City Data Services, funds effective July 1, 2027. prevailing_wage_trigger true has no prevailing_wage_basis; the likely basis is CDBG Davis-Bacon at 8 or more assisted units, which should be cited. Deadline refresh November 10, 2026: Antioch Community Grants page Key Timeline still shows NOFA release October 15, 2026 and submission deadline Monday December 7, 2026; an older section on the same page still reads Date To Be Announced. Deadline refresh November 11, 2026: Antioch Community Grants page (civicplus origin host) Key Timeline still shows submission deadline Monday December 7, 2026; older sections on the page still read Date To Be Announced and first week of December 2026.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C))."
   }
@@ -389,14 +388,14 @@
    "next_deadline_date": "2026-12-07",
    "deadline_check": "future_date",
    "link_status": "ok",
-   "audit_note": "PW pass Nov 9, 2026: County guidelines state no state prevailing wage rule for Measure X; changed true to unclear. Deadline refresh November 10, 2026: Measure X Housing Fund page and the FY 2027/28 NOFA PDF (which names Measure X Housing) still show applications due December 7, 2026 at 5:00 PM.",
+   "audit_note": "PW pass Nov 9, 2026: County guidelines state no state prevailing wage rule for Measure X; changed true to unclear. Deadline refresh November 10, 2026: Measure X Housing Fund page and the FY 2027/28 NOFA PDF (which names Measure X Housing) still show applications due December 7, 2026 at 5:00 PM. Deadline refresh November 11, 2026: County pages (civicplus origin host) and FY 2027/28 NOFA PDF still show applications due December 7, 2026 at 5:00 PM via City Data Services; no extension or addendum posted as of this check; Measure X page lists the same FY 2027/28 schedule.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. Contra Costa County FY 2027/28 Affordable Housing Program Guidelines section 8.6 leave state prevailing wage to the developer (developers must determine whether state prevailing wage applies and register the project); only federal Davis-Bacon is stated (HOME 12+ assisted units, CDBG 8+ units). Below-market loans to projects with 40% of units at 80% AMI for 20 years are exempt under 1720(c)(5)(E) unless the program requires otherwise. https://ca-contracostacounty3.civicplus.com/DocumentCenter/View/93026/2027-28-Housing-Guidelines---Entire-Document-Large-PDF"
   }
  },
  {
   "record_id": "6f2b1a4e75",
-  "audit_reason": "deadline_near",
+  "audit_reason": "recheck",
   "county_tag": "Fresno",
   "record": {
    "level": "city",
@@ -416,22 +415,60 @@
     "acquisition-rehab"
    ],
    "application_cycle": "rolling",
-   "next_deadline": "Council action to adopt Substantial Amendment 2025-02 and authorize the HUD Section 108 application is on the November 12, 2026 agenda (ID 26-1506) after earlier versions were tabled October 8 and November 5, 2026. No loan pool NOFA yet; the City will post one on PlanetBids after HUD approval, timing not stated. Verify with the Community Development Division.",
+   "next_deadline": "No open round as of November 15, 2026. On November 12, 2026 the City Council adopted Substantial Amendment 2025-02 and authorized the $15 million HUD Section 108 loan application (ID 26-1506, Resolution 2026-280, approved on consent). The loan pool NOFA will be posted on PlanetBids after HUD approves the Section 108 application; no timing stated.",
    "prevailing_wage_trigger": "true",
    "layering_notes": "Land acquisition gap, so it fits early in the stack ahead of LIHTC applications, and can help secure site control for TCAC/CDLAC rounds. CDBG/Section 108 rules apply (Davis-Bacon at 8 or more units for assisted construction, NEPA, URA relocation). Competes with future City CDBG public infrastructure spending because CDBG is pledged for repayment. Separate from the City's earlier $20M Section 108 loan for the Senior Activity Center.",
    "source_url": "https://www.fresno.gov/wp-content/uploads/2026/08/Section-108-Loan-Guarantee-Application-Affordable-Housing-Development-Loan-Pool-10w1789.pdf",
    "record_id": "6f2b1a4e75",
-   "cycle_notes": "City NOFA after HUD approval",
+   "cycle_notes": "Council adopted Resolution 2026-280 on November 12, 2026 (ID 26-1506, item 2.-I., approved on the consent calendar, moved by Karbassi, seconded by Arias), adopting Substantial Amendment 2025-02 to the FY 2025-2026 Annual Action Plan and authorizing the $15 million Section 108 application to HUD; earlier versions were tabled October 8, 2026 (ID 26-1201) and November 5, 2026 (ID 26-1372). The item is marked subject to Mayor's veto. Legistar minutes for November 12, 2026 are still in draft. Next steps: City submits the application, HUD approval, then a City NOFA on PlanetBids.",
    "eligible_project_detail": [
     "new construction",
     "acquisition-rehab"
    ],
-   "next_deadline_date": "2026-11-12",
-   "deadline_check": "future_date",
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
    "link_status": "ok",
    "prevailing_wage_basis": "Program rule: the City of Fresno Section 108 Loan Guarantee Program Underwriting and Servicing guidelines (May 2026, Prevailing Wage section, page 12 of 58, in the Section 108 application, https://www.fresno.gov/wp-content/uploads/2026/08/Section-108-Loan-Guarantee-Application-Affordable-Housing-Development-Loan-Pool-10w1789.pdf) state that housing development projects are a public work for federal purposes including Davis-Bacon and Related Acts and for State purposes under Labor Code 1720 et seq., absent a contrary written determination by HUD, DIR or a court, and that developers shall perform project work as a public work. Federal basis: Section 108 is assistance under Title I of the Housing and Community Development Act, and 24 CFR 570.603 (https://www.law.cornell.edu/cfr/text/24/570.603) applies Davis-Bacon to construction financed with that assistance, for residential rehabilitation only at 8 or more units; the guidelines checklist applies Davis-Bacon to projects with more than 11 assisted units.",
+   "last_audited": "2026-11-15",
+   "audit_note": "Deadline refresh November 10, 2026: Legistar shows the item tabled October 8 (ID 26-1201) and November 5, 2026 (ID 26-1372) and re-agendized for November 12, 2026 as item 2-I (ID 26-1506). Deadline refresh November 11, 2026: Fresno Legistar API events show the City Council regular meeting on November 12, 2026 at 9:00 AM with a Final agenda, and the agenda PDF lists item 2.-I, ID 26-1506, the resolution adopting Substantial Amendment 2025-02 and authorizing the $15 million Section 108 application. Date still stands; no minutes yet as the meeting has not occurred. Recheck November 15, 2026: Fresno Legistar API shows ID 26-1506 (matter 22210) Passed on November 12, 2026, approved on consent with minutes note Resolution 2026-280 adopted; minutes still draft, so the public Legistar page shows the action as not available. Item is subject to Mayor's veto."
+  },
+  "recheck_note": "Fresno: Resolution 2026-280 (ID 26-1506) adopted November 12, 2026 on consent, subject to Mayor's veto. Confirm no veto, minutes final, and any HUD submission or loan pool NOFA."
+ },
+ {
+  "record_id": "3b88b743dc",
+  "audit_reason": "deadline_near",
+  "county_tag": "Marin",
+  "record": {
+   "level": "county",
+   "jurisdiction": "Marin County",
+   "date_researched": "2026-11-06",
+   "research_pass": "2_county",
+   "county_tag": "Marin",
+   "confidence": "verified",
+   "program_name": "ADU and JADU development fee waiver, unincorporated Marin County (up to $10,000 for deed-restricted affordable ADUs; no countywide affordable multifamily fee waiver)",
+   "administering_agency": "Marin County Community Development Agency",
+   "funding_type": "fee waiver",
+   "typical_award_size": "No fee waiver program exists for affordable multifamily housing. The only adopted County development fee waiver is the ADU and JADU program: a Board resolution of March 11, 2025 extends the Community Development Agency Director's delegated authority to waive or reduce building permit fees through December 31, 2026, up to $1,500 per JADU, $2,500 per ADU, $5,000 for an ADU deed restricted to a moderate-income household (81 to 100 percent AMI) and $10,000 for an ADU deed restricted to a low-income household (up to 80 percent AMI). In 2024 the County processed 27 ADU waivers (one affordable deed-restricted) and 1 JADU waiver totaling $78,000.",
+   "per_unit_cap": null,
+   "affordability_requirement": "Base ADU and JADU waivers: owner affirms the unit will not be a short-term rental. Higher tiers: recorded deed restriction renting the ADU to a low-income (up to 80 percent AMI) or moderate-income (81 to 100 percent AMI) household.",
+   "eligible_project_types": [
+    "adu"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "Rolling until December 31, 2026, when the current delegation expires unless the Board extends it.",
+   "prevailing_wage_trigger": "unclear",
+   "layering_notes": "Corrected from a negative finding: Marin County has an adopted fee waiver, but only for ADUs and JADUs; there is still no countywide fee waiver or reduction for affordable multifamily projects. Development Code 22.24.020(C)(2) says nothing requires direct financial incentives such as fee waivers and leaves them to County discretion, so a multifamily developer would request fee relief case by case (Affordable Housing Fund or a density bonus concession). Separately, the County policies page describes reductions of the affordable housing impact fee or in-lieu fee for projects with affordable units beyond the minimum; that is an inclusionary compliance option under Chapter 22.22 (record 02b451fc33), not a development fee waiver. The ADU waiver stacks with the ADU Center technical assistance pilot.",
+   "source_url": "https://marin.granicus.com/MetaViewer.php?view_id=33&event_id=3961&meta_id=1365949",
+   "record_id": "3b88b743dc",
+   "cycle_notes": "Delegated waiver authority runs January 1, 2025 through December 31, 2026 (Board action March 11, 2025, extending Resolution 2021-34 and the JADU authority first granted in 2017). Applicants request the waiver with the building permit application to the Building and Safety Division. The General Fund reimburses CDA for non-deed-restricted waivers; the Affordable Housing Fund reimburses waivers for deed-restricted units.",
+   "eligible_project_detail": [
+    "accessory dwelling units and junior ADUs in unincorporated Marin, with higher waivers for deed-restricted affordable ADUs"
+   ],
+   "next_deadline_date": "2026-12-31",
+   "deadline_check": "future_date",
+   "audit_note": "2026-11-09: marincounty.gov and marincounty.org (policies and fees page, fee guide PDFs) still return Cloudflare 403. Read the official March 11, 2025 Board letter on marin.granicus.com (CDA Housing and Federal Grants Division, Extend Development Fee Waivers for ADUs and JADUs through December 31, 2026) and the CAMARIN GovDelivery bulletin reporting the Board vote. program_name needs a manual edit to describe the ADU and JADU fee waiver program. Deadline refresh November 10, 2026: reread the March 11, 2025 Board letter (delegation through December 31, 2026) and scanned Marin Board of Supervisors agendas on marin.granicus.com from June 9 through November 10, 2026; no extension of the ADU and JADU fee waiver delegation has been agendized, and no later meetings are posted yet. Recheck in December 2026.",
    "last_audited": "2026-11-10",
-   "audit_note": "Deadline refresh November 10, 2026: Legistar shows the item tabled October 8 (ID 26-1201) and November 5, 2026 (ID 26-1372) and re-agendized for November 12, 2026 as item 2-I (ID 26-1506)."
+   "prevailing_wage_basis": "Waived or reduced fees are public funds under Labor Code 1720(b)(4) (https://california.public.law/codes/labor_code_section_1720), but 1720(c)(1) exempts private residential projects built on private property unless built under an agreement with a state agency, redevelopment agency or local public housing authority, which typically fits an owner-built ADU. The March 11, 2025 Board letter (https://marin.granicus.com/MetaViewer.php?view_id=33&event_id=3961&meta_id=1365949) states no wage rule. Development Code 22.24.020(C)(2) (https://www.zoneomics.com/code/marin-county-unincorporated-CA/chapter_3) notes that direct financial incentives such as fee waivers may require prevailing wages if State law requires."
   }
  },
  {
@@ -473,7 +510,96 @@
    "deadline_check": "future_date",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C)).",
-   "audit_note": "City spot check Nov 9, 2026: affordability_requirement said only HOME rents and 80% AMI limits; the City CDBG and HOME page states CHDO-acquired HOME rental properties serve households at or below 60% AMI for at least 15 years, so 60% AMI and the 15 year term were added. The FY 2027-28 CDBG NOFA (packets October 8, 2026, due 5:00 p.m. December 10, 2026) matches the record. Deadline refresh November 10, 2026: City CDBG and HOME page reread; FY 2027-28 CDBG NOFA still open with packets from October 8, 2026 and applications due 5:00 p.m. Thursday, December 10, 2026, with no extension or change posted."
+   "audit_note": "City spot check Nov 9, 2026: affordability_requirement said only HOME rents and 80% AMI limits; the City CDBG and HOME page states CHDO-acquired HOME rental properties serve households at or below 60% AMI for at least 15 years, so 60% AMI and the 15 year term were added. The FY 2027-28 CDBG NOFA (packets October 8, 2026, due 5:00 p.m. December 10, 2026) matches the record. Deadline refresh November 10, 2026: City CDBG and HOME page reread; FY 2027-28 CDBG NOFA still open with packets from October 8, 2026 and applications due 5:00 p.m. Thursday, December 10, 2026, with no extension or change posted. Deadline refresh November 11, 2026: reread the City CDBG and HOME page; FY 2027-28 CDBG NOFA still shows applications due 5:00 p.m. Thursday, December 10, 2026, with no extension or change posted."
+  }
+ },
+ {
+  "record_id": "8c690732b5",
+  "audit_reason": "deadline_near",
+  "county_tag": "Orange",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Santa Ana",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Orange",
+   "confidence": "verified",
+   "program_name": "Project-Based Vouchers, Housing Authority of the City of Santa Ana (SAHA)",
+   "administering_agency": "Housing Authority of the City of Santa Ana (Community Development Agency), waiting list hotline (714) 667-2284",
+   "funding_type": "rental assistance",
+   "typical_award_size": "PBVs are committed to City-financed projects through the Affordable Housing Development RFP: Estrella Springs 89 PBVs (89 PSH units, former Budget Inn), WISEPlace on Broadway 25 PBVs (15 set aside for domestic violence survivors), Crossroads at Washington 15 PBVs (43 PSH units of 86), Richard Lehn Intergenerational Housing 8 PBVs (11 units, under construction), plus earlier commitments at Casa Querencia (57 units), Heroes' Landing (75), The Orchard (72) and FX Residences (17). PBV waiting lists for Crossroads at Washington and Andalucia closed April 30, 2026. SAHA received 25 Foster Youth to Independence vouchers in August 2025. Total HCV count not confirmed from an opened document.",
+   "per_unit_cap": null,
+   "affordability_requirement": "PBV households at or below 50% AMI at admission (30% of adjusted income toward rent); PSH units generally 30% AMI with Coordinated Entry referrals; HAP contracts up to 20 years.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "supportive housing"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "Request PBVs in the RFP quarterly rounds (next January 11, 2027); SAHA's FY 2026 Annual Plan draft (Feb 17, 2026) was opened but lists no fixed PBV allotment.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Santa Ana is one of four PHAs in Orange County (with OCHA, Anaheim and Garden Grove) and has been the most active in project-basing: 89 PBVs at Estrella Springs is the largest single PBV award in the county. A HAP contract is not itself a prevailing wage trigger but Davis-Bacon applies to new construction or rehab of nine or more PBV units and PBVs bring a HUD subsidy layering review. Combine with City HOME or Housing Successor loans, County MHSA/BHSA capital and OCHFT. The City also receives its own HHAP allocation (Richard Lehn used $2,021,319 HHAP), so the operating stack for PSH can be entirely city-controlled. PSH properties page, Housing Authority page, PBV waiting list notices and the 2025 Affordable Housing Awards release opened on santa-ana.gov.",
+   "source_url": "https://santa-ana.gov/about-our-permanent-supportive-housing-properties/",
+   "record_id": "8c690732b5",
+   "cycle_notes": "requested with or without capital in the Affordable Housing Development RFP",
+   "eligible_project_detail": [
+    "supportive housing",
+    "new construction",
+    "acquisition-rehab",
+    "motel conversion"
+   ],
+   "next_deadline_date": "2027-01-11",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "Federal Davis-Bacon: 24 CFR 983.153(c) (PBV development requirements, labor standards) requires the owner and its contractors to pay Davis-Bacon wages in the case of development involving nine or more contract units, whether or not completed in stages (https://www.law.cornell.edu/cfr/text/24/983.153). Applies only to PBVs committed under a development agreement for new construction or rehab; PBVs placed on existing housing with 8 or fewer contract units, or no development activity, do not trigger it. State prevailing wage depends separately on other public funds in the deal under Labor Code 1720.",
+   "audit_note": "Prevailing wage set true per 24 CFR 983.153(c): Davis-Bacon at 9+ PBV contract units in development; existing-housing PBVs are not covered.",
+   "last_audited": "2026-11-09"
+  }
+ },
+ {
+  "record_id": "c5b437d4e2",
+  "audit_reason": "deadline_near",
+  "county_tag": "Orange",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Santa Ana",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Orange",
+   "confidence": "verified",
+   "program_name": "HOME Investment Partnerships, CDBG and ESG entitlement (FY 2025-2029 Consolidated Plan)",
+   "administering_agency": "City of Santa Ana Community Development Agency, Housing Division (HOME Participating Jurisdiction since 1994)",
+   "funding_type": "grant",
+   "typical_award_size": "Five-year Consolidated Plan FY 2025-2029 anticipates $41,700,000: CDBG $30,123,118, HOME $9,093,495, ESG $2,504,870. HOME development funds are deployed as loans through the Affordable Housing Development RFP ($11,533,196 of HOME and $715,622 of HOME-ARP available in RFP 26-004A), with 15% of each annual HOME allocation reserved for certified CHDOs. CDBG funds public services, infrastructure, the Residential Rehabilitation Program (grants up to $25,000, closed in Q4 FY 2025-26 when funds ran out) and shelter; HOME also funds the My First Home mortgage assistance program.",
+   "per_unit_cap": "HOME: HUD maximum per-unit subsidy limits; affordability period 5, 10 or 15 years for rental assistance under $25,000, $25,000 to $50,000, and over $50,000 per unit (20 years for new construction), but the City records 55-year covenants on its loans.",
+   "affordability_requirement": "HOME rental units at or below 80% AMI at High and Low HOME rents, 20% of HOME-assisted units at 50% AMI in projects of five or more HOME units; CDBG national objective benefit to low and moderate income persons.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "supportive housing",
+    "homeownership",
+    "rental assistance"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "Annual Action Plan adopted each spring for the July 1 program year; developer requests go through the Affordable Housing Development RFP quarterly deadlines (next January 11, 2027). Public service and CDBG applications are solicited in the winter before the Action Plan.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Santa Ana's HOME grant (about $1,800,000 a year) is larger than the County Urban County HOME grant ($1,244,583) and the City lends most of it to multifamily deals rather than TBRA, which is why HOME is the largest line in the RFP. Davis-Bacon applies at 12 or more HOME-assisted units; HOME brings NEPA, Section 3 and a HUD subsidy layering review. HOME-ARP is limited to permanent supportive housing. Santa Ana is outside the County Urban County program, so County HOME is not available inside the city. Consolidated Plan page, CDBG page, HOME page and Grants page opened on santa-ana.gov; RFP PDF supplies the HOME terms.",
+   "source_url": "https://santa-ana.gov/con-plan/",
+   "record_id": "c5b437d4e2",
+   "cycle_notes": "",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "supportive housing",
+    "affordable ownership",
+    "tenant-based rental assistance"
+   ],
+   "next_deadline_date": "2027-01-11",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "HOME: 24 CFR 92.354 Davis-Bacon applies at 12 or more HOME-assisted units (restated in RFP 26-004A Exhibit IV page 31, also for HOME-ARP); CDBG: Davis-Bacon applies to residential construction of 8 or more units (HCD Act of 1974 Section 110). Local layer: HOME development loans are awarded through RFP 26-004A, and the City CWA (effective June 6, 2023, RFP Exhibit V) Section 2.2.4 covers any affordable housing project receiving City funds, Section 5.1 requires prevailing wage rates, and RFP Section IV (page 24) requires union hiring hall referral and 30% local craft hours (Santa Ana and Orange County ZIP codes, veterans or MC3 graduates). SAMC 33-206 (2014) only adopts state prevailing wage law for City public works.",
+   "audit_note": "PW pass B November 10, 2026: basis expanded with CWA Sections 2.2.4 and 5.1 read in RFP 26-004A Exhibit V. Trigger stays true.",
+   "last_audited": "2026-11-10"
   }
  },
  {
@@ -516,17 +642,275 @@
     "affordable ownership",
     "limited-equity cooperatives"
    ],
-   "next_deadline_date": "2026-11-30",
+   "next_deadline_date": "2027-01-11",
    "deadline_check": "future_date",
    "link_status": "ok",
    "prevailing_wage_basis": "RFP No. 26-004A (May 1, 2026), pages 11 to 12: pro formas must assume State prevailing wages and/or Federal Davis-Bacon wages and compliance with the City CWA; HOME and HOME-ARP Davis-Bacon applies at 12 or more assisted units (24 CFR 92.354, restated in RFP Exhibit IV page 31). Santa Ana Community Workforce Agreement with the Los Angeles/Orange Counties Building and Construction Trades Council, effective June 6, 2023 (reproduced as Exhibit V of RFP 26-004A, pages 54 to 78): Section 2.2.4 makes 'any Affordable Housing projects that receive City funds' covered Project Work, with no dollar threshold (the $750,000 multi-trade and $100,000 specialty thresholds in 2.2.1 and 2.2.2 apply to public works contracts); Section 5.1 requires covered employees to be paid the hourly rates in the applicable prevailing wage determination; Section 11.2 requires compliance with state prevailing wage law and Santa Ana Municipal Code 33-206. RFP 26-004A Section IV (page 24) and General Terms item (2) (page 19) state the CWA applies to City-funded affordable housing projects, is enforced in the final City agreement, requires union hiring hall referral, and requires at least 30% of craft hours by Santa Ana (Tier 1) or Orange County (Tier 2) ZIP code residents, veterans or MC3 pre-apprenticeship graduates, measured on certified payroll; each proposer signs Attachment H and each contractor signs a Letter of Assent. SAMC 33-206 (emergency ordinance, December 16, 2014) applies state prevailing wage law to City public works as defined in Labor Code 1720, so it adds no coverage beyond state law; the local layer is the CWA. Note: the RFP's Exhibit II sample pre-loan commitment (page 44) leaves the Labor Code 1720 state prevailing wage determination to the developer, but the CWA wage clause applies to all City-funded affordable housing regardless.",
-   "audit_note": "PW pass B November 10, 2026: read the CWA text in RFP Exhibit V (scanned pages rendered and read) and the 2014 SAMC 33-206 ordinance; basis now cites CWA Sections 2.2.4, 5.1 and 11.2. Trigger stays true. Deadline refresh November 10, 2026: RFP PDF key dates reread and the City RFP page (santa-ana.gov/affordable-housing-requests-for-proposals) still lists RFP 26-004A as current; question deadline November 30, 2026 and proposal due date January 11, 2027 stand. PlanetBids addenda could not be read (JavaScript portal), so any schedule addendum posted there was not checked.",
+   "audit_note": "PW pass B November 10, 2026: read the CWA text in RFP Exhibit V (scanned pages rendered and read) and the 2014 SAMC 33-206 ordinance; basis now cites CWA Sections 2.2.4, 5.1 and 11.2. Trigger stays true. Deadline refresh November 10, 2026: RFP PDF key dates reread and the City RFP page (santa-ana.gov/affordable-housing-requests-for-proposals) still lists RFP 26-004A as current; question deadline November 30, 2026 and proposal due date January 11, 2027 stand. PlanetBids addenda could not be read (JavaScript portal), so any schedule addendum posted there was not checked. Deadline refresh November 11, 2026: reread the RFP PDF schedule (Q3 proposals January 11, 2027, Q4 May 3, 2027; question deadlines November 30, 2026 and April 5, 2027) and the City RFP page, which still lists RFP 26-004A as current. The PlanetBids page returned no readable content, so addenda posted there were not checked.",
    "last_audited": "2026-11-10"
   }
  },
  {
-  "record_id": "64db10b2dc",
+  "record_id": "fb9539f944",
   "audit_reason": "deadline_near",
+  "county_tag": "Orange",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Santa Ana",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Orange",
+   "confidence": "verified",
+   "program_name": "Low and Moderate Income Housing Asset Fund (Housing Authority of the City of Santa Ana as Housing Successor to the Santa Ana Community Redevelopment Agency)",
+   "administering_agency": "Housing Authority of the City of Santa Ana as Housing Successor, staffed by the Community Development Agency Housing Division",
+   "funding_type": "loan",
+   "typical_award_size": "LMIHAF ending balance $4,134,871 at June 30, 2025 (FY 2024-25 SB 341 report); $305,772 deposited and $0 spent on development that year. $2,630,914 of Housing Successor funds are in RFP 26-004A. Past commitments: $6,195,000 in 2016 for 69 units and $13,222,740 in 2017 for 118 units. The Housing Successor also ground-leases former RDA sites for 65 to 99 years: 1126 and 1146 Washington (Crossroads at Washington, 86 units, completed October 2024), 801-809 E. Santa Ana Blvd (FX Residences, 16 to 17 PSH units, completed April 2025), 826 N. Lacy (two Habitat homes, 2023). The City and Housing Successor loan portfolio totals $155,432,612 in 344 loans (325 deferred or residual receipts).",
+   "per_unit_cap": "Subject to the HUD per-unit limits adopted in the City's Affordable Housing Funds Policies for by-right requests; otherwise sized by gap analysis.",
+   "affordability_requirement": "Low and moderate income (up to 120% AMI) under Health and Safety Code 34176.1; at least 30% of expenditures over each five-year period must serve households at or below 30% AMI (extremely low income test reported for July 2020 to June 2025); senior housing limited to 50% of assisted units over 10 years.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "supportive housing",
+    "homeownership"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "Next RFP quarterly deadline January 11, 2027; land assets are offered when the Housing Authority issues site-specific RFPs.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Small compared with the County's $29,000,000 LMIHAF but flexible: no federal strings, can serve moderate income and mixed-use, and the Housing Authority's land is the real asset (Crossroads and FX Residences were built on 65- and 99-year ground leases). Pair with HOME in the same RFP, SAHA PBVs, County MHSA/BHSA capital and OCHFT. Projects funded through the City RFP are covered by the June 6, 2023 Community Workforce Agreement (union hiring halls, prevailing wage rates, 30% local craft hours), so budget a labor premium even where a Labor Code 1720(c) exemption would otherwise apply. FY 2024-25 Housing Successor Annual Report PDF and the Successor Agency page opened on santa-ana.gov; CWA text read in RFP 26-004A Exhibit V.",
+   "source_url": "https://storage.googleapis.com/proudcity/santaanaca/2026/02/f9299188-fy-2024-2025-housing-successor-annual-report.pdf",
+   "record_id": "fb9539f944",
+   "cycle_notes": "offered through the annual Affordable Housing Development RFP",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "supportive housing",
+    "affordable ownership",
+    "ground lease of city-owned sites"
+   ],
+   "next_deadline_date": "2027-01-11",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "audit_note": "PW pass B November 10, 2026: unclear changed to true. CWA text (RFP 26-004A Exhibit V) Section 2.2.4 covers any affordable housing project receiving City funds and Section 5.1 requires prevailing wage rates; the RFP offers Housing Successor funds under the same terms.",
+   "last_audited": "2026-11-10",
+   "prevailing_wage_basis": "Housing Successor funds are offered through RFP 26-004A ($2,630,914), and the RFP states the City CWA applies to City-funded affordable housing projects and is enforced in the final agreement. Santa Ana Community Workforce Agreement with the Los Angeles/Orange Counties Building and Construction Trades Council, effective June 6, 2023 (reproduced as Exhibit V of RFP 26-004A, pages 54 to 78): Section 2.2.4 makes 'any Affordable Housing projects that receive City funds' covered Project Work, with no dollar threshold (the $750,000 multi-trade and $100,000 specialty thresholds in 2.2.1 and 2.2.2 apply to public works contracts); Section 5.1 requires covered employees to be paid the hourly rates in the applicable prevailing wage determination; Section 11.2 requires compliance with state prevailing wage law and Santa Ana Municipal Code 33-206. RFP 26-004A Section IV (page 24) and General Terms item (2) (page 19) state the CWA applies to City-funded affordable housing projects, is enforced in the final City agreement, requires union hiring hall referral, and requires at least 30% of craft hours by Santa Ana (Tier 1) or Orange County (Tier 2) ZIP code residents, veterans or MC3 pre-apprenticeship graduates, measured on certified payroll; each proposer signs Attachment H and each contractor signs a Letter of Assent. SAMC 33-206 (emergency ordinance, December 16, 2014) applies state prevailing wage law to City public works as defined in Labor Code 1720, so it adds no coverage beyond state law; the local layer is the CWA. State law alone would be uncertain: Labor Code 1720(c)(4) excludes housing paid solely from former redevelopment Low and Moderate Income Housing Fund moneys, 1720(c)(5)(E) exempts qualifying below-market residential loans, and 1720(c)(3) exempts de minimis subsidy (https://california.public.law/codes/labor_code_section_1720). The trigger rests on the CWA wage clause, not on Labor Code 1720. Caveat: the CWA says 'City funds'; the RFP treats Housing Successor funds as covered, but a Housing Authority land disposition outside the RFP was not tested."
+  }
+ },
+ {
+  "record_id": "b9057c1e22",
+  "audit_reason": "deadline_near",
+  "county_tag": "Riverside",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Riverside",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Riverside",
+   "confidence": "verified",
+   "program_name": "Prohousing designation and Prohousing Incentive Program (PIP) loans, City of Riverside",
+   "administering_agency": "City of Riverside Housing and Human Services Department (designation by HCD)",
+   "funding_type": "loan",
+   "typical_award_size": "City has received $2.44M in PIP to date: $1,000,000 loan to Mulberry Gardens Family (149 units) and $1,440,000 to Sunrise at Bogart (22 PSH units). Council authorized an application for up to $1,440,000 in PIP Round 4 (March 24, 2026); loans come back to Council project by project.",
+   "per_unit_cap": "None published.",
+   "affordability_requirement": "PIP-assisted units at or below 50% AMI; 55-year covenants in first position.",
+   "eligible_project_types": [
+    "new construction",
+    "supportive housing"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "Prohousing designation (awarded March 30, 2023) expires January 1, 2027. The Housing and Homelessness Committee took up reapplication on August 31, 2026; a reapplication resolution and HCD submittal must happen before January 2027 for the City to keep PIP eligibility and Prohousing scoring points.",
+   "prevailing_wage_trigger": "unclear",
+   "layering_notes": "Designation also gives Riverside projects Prohousing points or preference in HCD competitive programs (AHSC, IIG and others), a meaningful edge for City sites. PIP residual receipts flow to the LAHTF. Risk: staff estimate 16 confident and up to 23 uncertain points against a 30-point threshold under the stricter 2024 criteria, so the designation could lapse. Recorded at city level because the City selects and lends to projects, although the money is HCD's.",
+   "source_url": "https://riversideca.legistar1.com/riversideca/attachments/6a5bf8ac-0390-4374-8266-cbdc5145ea9a.docx",
+   "record_id": "b9057c1e22",
+   "cycle_notes": "",
+   "eligible_project_detail": [
+    "new construction",
+    "supportive housing"
+   ],
+   "next_deadline_date": "2027-01-01",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "HCD PIP Round 4 Guidelines and the 2026 PIP Final Guidelines contain no prevailing wage provision (Labor Code is cited only for the H-2A agricultural employer restriction), and the City staff report is silent. PIP loans are public funds under Labor Code 1720(b), but the 1720(c)(5)(E) below-market loan exemption can apply to 50% AMI covenanted projects, as in DIR PW 2016-035. Outcome is project-specific.",
+   "audit_note": "Leave unclear: only basis is the general Labor Code 1720(b) public funds definition; coverage turns on 1720(c) exemptions and project facts. PIP guidelines (Round 4 and 2026) and City staff report searched 2026-11-08.",
+   "last_audited": "2026-11-09"
+  }
+ },
+ {
+  "record_id": "3038f76416",
+  "audit_reason": "deadline_near",
+  "county_tag": "Sacramento",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Sacramento",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Sacramento",
+   "confidence": "verified",
+   "program_name": "Multifamily Mortgage Revenue Bonds, Housing Authority of the City of Sacramento (SHRA conduit issuance)",
+   "administering_agency": "Sacramento Housing and Redevelopment Agency for the Housing Authority of the City of Sacramento",
+   "funding_type": "bond",
+   "typical_award_size": "Tax-exempt and taxable conduit bonds for rental projects of 12 or more units in the City; no minimum or maximum issue size (cost-effectiveness usually sets a floor). Applications for bonds without an SHRA loan are accepted year round; bond-plus-loan requests follow the SHRA pre-application schedule. Private placements require accredited or qualified institutional buyers in $250,000 denominations with investor letters.",
+   "per_unit_cap": "Not applicable.",
+   "affordability_requirement": "Federal minimum 20% at 50% AMI or 30% at 60% AMI plus 10% at 50% AMI (H&S 34312.3); CDLAC and CTCAC rules govern; SHRA adds its 15% at 50% AMI and 5% at 30% AMI policy when an SHRA loan is included; non-competitive CTCAC deals averaging above 60% AMI must average at or below 59% AMI. Refundings that extend maturity require at least 10% of units at 50% or 60% AMI for 15 more years.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "Bond-only applications any time; bond-with-loan applications follow the proposed 2027 SHRA schedule: pre-applications January 4, 2027 and July 1, 2027, full applications March 1, 2027 and September 1, 2027, approvals June 29, 2027 and January 25, 2028. SHRA Commission then City Council and Housing Authority approval, then CDLAC allocation.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "SHRA prefers to be the issuer for City projects and pairs bonds with its gap loan; CSCDA or CMFA remain alternatives if timing does not fit. Bond policy requires the nonprofit owner to have material day-to-day involvement for projects claiming the welfare exemption, matching BOE scrutiny of managing general partners (see County Assessor record). Policies: 2026 City Multifamily Lending and Mortgage Revenue Bond Policies (Section 9).",
+   "source_url": "https://www.shra.org/wp-content/uploads/2026/08/2026-SHRA-Multifamily-Lending-Policies-City-final.pdf",
+   "record_id": "3038f76416",
+   "cycle_notes": "2027 schedule is Exhibit B to the 2027 SHRA budget item (SHRC heard Nov 4, 2026; County Board agenda Nov 3, 2026; City Council and Housing Authority hearing Nov 10, 2026); final adoption not yet confirmed. Schedule not yet posted on shra.org as of 2026-11-10.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": "2027-01-04",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "False for the bond financing itself. DIR coverage determinations PW 2006-001 Horizons at Indio (https://www.dir.ca.gov/OPRL/coverage/year2007/2006-001.pdf) and PW 2006-020(A) Heber (https://www.dir.ca.gov/OPRL/coverage/year2007/2006-020(A).pdf), following PW 2004-016 Rancho Santa Fe, hold that conduit multifamily revenue bonds, where the issuer assigns its rights to a private trustee that advances proceeds to the borrower and receives repayments directly, are not payment of public funds under Labor Code 1720(b)(1) and not a public below-market loan under 1720(b)(4). SHRA's structure matches: 2026 SHRA City Multifamily Lending and Bond Policies Section 9.1.3 state there is no liability to or pledge of the City's, the Housing Authority's or SHRA's faith, credit or taxing power, repayment is limited to private project revenues, and the program is self-supporting with the developer paying all costs; Section 9.4.11 provides a bank bond trustee as custodian of funds. Caveat: SHRA gap loans, HOME, CDBG or other public funds in the same deal are tested separately under SHRA policy 6.1 and Labor Code 1720 (1720(c)(5)(E) exemption; Davis-Bacon for HOME at 12+ or CDBG at 8+ units). Sources: https://www.shra.org/wp-content/uploads/2026/08/2026-SHRA-Multifamily-Lending-Policies-City-final.pdf ; https://california.public.law/codes/labor_code_section_1720",
+   "audit_note": "Nov 10, 2026: replaced the estimated early January 2027 pre-application with the dates in the proposed 2027 Multi-Family Loan and Mortgage Revenue Bond Application Schedule (SHRC Nov 4, 2026 packet).",
+   "last_audited": "2026-11-10"
+  }
+ },
+ {
+  "record_id": "77c3590bb3",
+  "audit_reason": "deadline_near",
+  "county_tag": "Sacramento",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Sacramento",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Sacramento",
+   "confidence": "verified",
+   "program_name": "City of Sacramento Housing Trust Fund (commercial linkage fee, City Code Chapter 18.56 Article IV)",
+   "administering_agency": "City of Sacramento Community Development Department, Planning Division (fee assessment); SHRA (fund administration and lending)",
+   "funding_type": "loan",
+   "typical_award_size": "Fee source for SHRA City gap loans. Nonresidential rates effective July 1, 2026 through June 30, 2027: office $3.35, hotel $3.19, commercial $2.69, manufacturing $2.09, warehouse $0.92 per square foot, a 0.49% San Francisco construction cost index adjustment from the FY 2025-26 rates ($3.33, $3.18, $2.68, $2.08, $0.91). Table H in the FY27 notice sets use-specific rates (for example major medical facility $5.22, laboratory $2.84, K-12 and college $2.79). The FY27 notice is attached to the City Fees and Charges database entry (fee ID 3798); the City Housing Trust Fund page still links the FY 2025-26 notice as of 2026-11-10. 2024 fund: $411,805 fees collected, $140,000 spent, $4.85M ending balance of which $807,861 uncommitted; $1.0M posted as available June 1, 2026.",
+   "per_unit_cap": "None published; SHRA policies apply (HUD Section 234 limit per restricted unit).",
+   "affordability_requirement": "Fund is restricted to housing for workforce households up to 80% AMI (very low and low income wage earners) under the 1989 jobs-housing nexus; 55-year SHRA regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "Deployed through the SHRA two-round schedule. Proposed 2027 SHRA schedule: pre-applications January 4, 2027 and July 1, 2027; full applications March 1, 2027 and September 1, 2027. Fee is paid at building permit on nonresidential projects; contact Ryan Dodge, (916) 808-8044, rdodge@cityofsacramento.org for fee questions.",
+   "prevailing_wage_trigger": "unclear",
+   "layering_notes": "Adopted 1989 (Chapter 17.708), moved into the Development Impact Fee chapter 18.56 on Feb 14, 2017; Council raised the fee 81.3% in 2004 (phased) and allows changes by resolution. Small and lumpy: about $0.4M to $0.6M a year in fees, so it is the smallest of the four City pools and is usually blended into a single SHRA loan with HOME and Mixed Income money. Parallel County Housing Trust Fund covers the unincorporated area (County rates $3.26 office to $1.08 warehouse since March 28, 2025). Annual report posted each May by SHRA.",
+   "source_url": "https://www.cityofsacramento.gov/community-development/planning/housing/housing-trust-fund",
+   "record_id": "77c3590bb3",
+   "cycle_notes": "Fee rates reset every July 1 by the San Francisco CCI (March to March). Fund money is lent through SHRA Multifamily Lending rounds; 2027 schedule is Exhibit B to the 2027 SHRA budget item (SHRC heard Nov 4, 2026; County Board agenda Nov 3, 2026; City Council and Housing Authority hearing Nov 10, 2026); final adoption not yet confirmed. No 2027 funds-available notice posted on shra.org as of 2026-11-10.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation"
+   ],
+   "next_deadline_date": "2027-01-04",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. Housing Trust Fund loans through SHRA are local fee money with no federal Davis-Bacon trigger; SHRA 2026 Multifamily Lending Policies, City (https://www.shra.org/wp-content/uploads/2026/08/2026-SHRA-Multifamily-Lending-Policies-City-final.pdf), Section 6.1 restates state law and the 1720(c)(5)(E) below-market loan exemption (40% of units at 80% AMI for 20 years) (https://california.public.law/codes/labor_code_section_1720).",
+   "audit_note": "Nov 10, 2026: FY 2026-27 Housing Trust Fund notice found (City Fees and Charges database attachment) and rates updated; SHRA 2027 application schedule found in the Nov 4, 2026 SHRC packet.",
+   "last_audited": "2026-11-10"
+  }
+ },
+ {
+  "record_id": "8fd8dede09",
+  "audit_reason": "deadline_near",
+  "county_tag": "Sacramento",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Elk Grove",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Sacramento",
+   "confidence": "verified",
+   "program_name": "City of Elk Grove Affordable Housing Fund and Affordable Housing Impact Fee (Municipal Code Chapters 16.88 and 16.89)",
+   "administering_agency": "City of Elk Grove Housing and Public Services Division (fund and RFPs); Finance Department (fee collection)",
+   "funding_type": "loan",
+   "typical_award_size": "Fee-funded local gap loan fund. New fees adopted September 23, 2026 (Resolution 2026-202, adopting the June 30, 2026 EPS nexus study) and Ordinance 09-2026 (second reading October 14, 2026), effective January 1, 2027, replacing the 2013 per-unit fees ($6,396 per single or two-unit dwelling and $3,837 per multi-unit dwelling in 2025): residential $3.59 per square foot single-unit, $3.29 owner-occupied multi-unit and $1.46 renter-occupied multi-unit; nonresidential $2.15 shopping center, $2.29 office (was $0.00), $0.39 industrial (manufacturing and warehouse merged), $1,146.75 per hotel room, plus per-unit rates for other uses, all including the 3% administrative fee. Fees were set at roughly 7.5% of the maximum justifiable fee. The City releases an RFP when the fund balance can support a project (generally about $5 million); the City reports $84 million lent to sixteen projects since inception (developer page, not opened).",
+   "per_unit_cap": "None published; set in each RFP and loan agreement.",
+   "affordability_requirement": "Ordinance 09-2026 expands fund uses to very low, low and moderate income households (previously very low and low) and adds EGMC 16.88.080 authorizing a local preference policy for deed-restricted rental and ownership units, consistent with fair housing law. Deed-restricted affordable housing is exempt from the residential fee.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "New fee schedule effective January 1, 2027. No open RFP found as of 2026-11-10; watch elkgrove.gov/affordable-housing/developers and the City's purchasing RFP page. Contact Joshua Tovar, Management Analyst, jtovar@elkgrove.gov, or the Housing and Public Services Division, (916) 683-7111.",
+   "prevailing_wage_trigger": "unclear",
+   "layering_notes": "Elk Grove is an impact-fee jurisdiction (like the City and County of Sacramento) with no inclusionary option, so market-rate rental projects pay the fee rather than build units; the 2026 renter-occupied rate was deliberately set low ($1.46 per square foot recommended) because the nexus study found multifamily infeasible at higher fees. Elk Grove is outside the SHRA lending area (SHRA finances in other cities only under cooperation agreements), so this fund, state sources and Elk Grove's own PLHA are the local layer. Past RFPs tied fund loans to City-owned sites (Sheldon Farms North and Old Town, 2023). elkgrove.gov HTML pages and codepublishing.com return 403 to automated access, but council attachment PDFs open; facts here come from the Sept 23, 2026 staff report (item 8.2), Ordinance 09-2026 (Oct 14, 2026 item 7.5) and the Sept 23 and Oct 14 minutes. The North State BIA supported the staff recommendation at the hearing.",
+   "source_url": "https://elkgrove.gov/sites/default/files/city-files/city-government/city-council/council-meetings/attachments/2026/09-23-26-8-2.pdf",
+   "record_id": "8fd8dede09",
+   "cycle_notes": "",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": "2027-01-01",
+   "deadline_check": "future_date",
+   "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. Affordable Housing Fund loans are public funds under Labor Code 1720(b)(1) (https://california.public.law/codes/labor_code_section_1720); 1720(c)(5)(E) may exempt below-market loans with 40% of units at 80% AMI for 20 years. No Elk Grove fund guideline stating prevailing wage was found.",
+   "audit_note": "Follow-up Nov 10, 2026: hearing outcome confirmed. Sept 23 minutes: Ordinance 09-2026 introduced 4-0 (Suen absent) and Resolution 2026-202 adopted at staff-recommended rates; Oct 14 minutes: Ordinance 09-2026 adopted on second reading. Fees effective Jan 1, 2027.",
+   "last_audited": "2026-11-10"
+  }
+ },
+ {
+  "record_id": "dc4482720d",
+  "audit_reason": "deadline_near",
+  "county_tag": "Sacramento",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Sacramento",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Sacramento",
+   "confidence": "verified",
+   "program_name": "SHRA Multifamily Lending Program (City of Sacramento gap financing: HOME, Housing Trust Fund, Mixed Income Housing fund, PLHA)",
+   "administering_agency": "Sacramento Housing and Redevelopment Agency (SHRA) on behalf of the City of Sacramento and the Housing Authority of the City of Sacramento",
+   "funding_type": "loan",
+   "typical_award_size": "Gap loans sized to the gap after all other sources, no stated per-project cap. City funds posted June 1, 2026: HOME $5,000,000, Housing Trust Fund/Workforce Housing $1,000,000, Mixed Income Housing/Workforce Housing $2,500,000, PLHA $680,000 (about $9.2M). Applicants request gap funds without naming a source. January 2026 City pre-applications: Hotel Berry (Jamboree, preservation, $5.1M) invited; Florin Family Apartments (CCH, $5.1M) and Q Street Apartments (Community HousingWorks, $2.0M) invited; requests of $6.5M to $12M (Mercy 2601 5th Street, Danco 6779 Q Street, TWG 1220 H Street, Dos Rios) declined for insufficient funds. Projects must have 12 or more units.",
+   "per_unit_cap": "No published cap; subsidy per restricted unit cannot exceed HUD Section 234 limits for the Sacramento area; HOME units capped by 24 CFR 92.250. Annual SHRA monitoring fee charged per assisted unit.",
+   "affordability_requirement": "55-year regulatory agreement (HOME units per federal rules). SHRA minimum: at least 15% of units at or below 50% AMI and 5% at or below 30% AMI based on feasibility; regulated share at least proportional to SHRA share of total development cost; restricted rents at least 10% below market. Housing Trust Fund and Mixed Income fund money is limited to workforce households (up to 80% AMI, jobs-housing nexus). Priorities: preservation at risk, then new construction and nonresidential conversion (PSH and homeless housing, veterans, workforce 30% to 60% AMI, other), then rehab of regulated stock, then market-rate to affordable conversion.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "2027 SHRA Multi-Family Loan and Mortgage Revenue Bond schedule (proposed): Pre-application January 4, 2027, full application March 1, 2027, environmental clearance May 3, 2027, SHRC June 23, 2027, Board/Council June 29, 2027; second round pre-application July 1, 2027, full application September 1, 2027, environmental clearance November 16, 2027, SHRC January 19, 2028, Board/Council January 25, 2028. 2027 schedule is Exhibit B to the 2027 SHRA budget item (SHRC heard Nov 4, 2026; County Board agenda Nov 3, 2026; City Council and Housing Authority hearing Nov 10, 2026); final adoption not yet confirmed. As of 2026-11-10 the SHRA multifamily page still says SHRA is not accepting pre-applications and links only the 2026 schedule and the June 1, 2026 funds-available notice; no 2027 funds-available notice or NOFA is posted. Phone (916) 440-1393.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "This is the City-side pool parallel to the County SHRA record (Pass 2); a project uses one or the other based on location, both run on the same schedule and policies (2026 City Multifamily Lending and Mortgage Revenue Bond Policies, amended July 29, 2026). Terms: up to 3% simple interest or the AFR, term up to 40 years from conversion or 55 years when senior public lenders require, 1.10x to 1.20x combined DSCR, payments deferred during construction and deferred developer fee repayment, residual receipts allowed; nonprofit managing general partner required; developer fee limited to $25,000/$15,000/$12,000 per unit tiers for non-tax-credit deals and deferred maximum fee for LIHTC deals. Federal HOME (12 or more units) and CDBG (8 or more units) trigger Davis-Bacon; SHRA treats state prevailing wage as applying unless the below-market loan exemption (40% of units at 80% AMI for 20 years) fits. Stack with the City Zero-Dollar Rate impact fee reduction, Housing Impact Fee exemption at 40 du/acre, SacSewer fee waivers (County record) and Housing Authority of the City of Sacramento bonds. SHRA does not expect a project-based voucher RFP in 2026. SB 802 moves SHRA into the Sacramento Area Housing and Homelessness Agency by Jan 1, 2028, so confirm the lender entity on 2027 and later commitments.",
+   "source_url": "https://www.shra.org/multi-family-housing-financing-lending-resources/",
+   "record_id": "dc4482720d",
+   "cycle_notes": "Two rounds a year aligned to CTCAC 9% and CDLAC rounds; pre-applications through Builder's Patch, then invited full applications; a separate funds-available notice lists City and County sources. 2026 rounds: pre-applications Jan 2 and July 1, 2026; full applications March 2 and Sept 1, 2026; Council approvals June 16, 2026 and Jan 19, 2027 (SHRC Jan 13, 2027). The Nov 4, 2026 SHRC packet also lists 2027 unfunded pipeline projects (for example 1220 H Street, Danco, $15.7M request; 16th and O, Eden Housing, $5.0M), and SHRC approved a $2M conditional loan commitment for Q Street Apartments on Nov 4, 2026.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": "2027-01-04",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C)).",
+   "last_audited": "2026-11-10",
+   "audit_note": "Nov 10, 2026: 2027 application schedule found as Exhibit B to the 2027 SHRA budget (SHRC Nov 4, 2026 packet; City Council hearing Nov 10, 2026); not yet posted on shra.org and no 2027 funds-available notice. Recheck the multifamily page in December 2026 for the funds notice."
+  }
+ },
+ {
+  "record_id": "64db10b2dc",
+  "audit_reason": "deadline_past",
   "county_tag": "San Diego",
   "record": {
    "level": "county",
@@ -561,16 +945,16 @@
     "supportive housing"
    ],
    "next_deadline_date": "2026-11-19",
-   "deadline_check": "future_date",
+   "deadline_check": "past_date",
    "link_status": "ok",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C)).",
-   "audit_note": "Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted."
+   "audit_note": "Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted. Deadline refresh November 11, 2026: reread the HCDS NOFA page and NOFA 2026-03 PDF; applications still due November 19, 2026 at 2:00 pm, with no addendum, extension or cancellation posted."
   }
  },
  {
   "record_id": "a05f7f39f4",
-  "audit_reason": "deadline_near",
+  "audit_reason": "deadline_past",
   "county_tag": "San Diego",
   "record": {
    "level": "county",
@@ -605,16 +989,59 @@
     "supportive housing"
    ],
    "next_deadline_date": "2026-11-19",
+   "deadline_check": "past_date",
+   "link_status": "ok",
+   "audit_note": "Spot check Nov 9, 2026: NOFA 2026-01 confirms $1.7M CDBG, release June 1, 2026, due July 10, 2026, award November 2026, 80% AMI, 55 years, 3% simple 55-year 50% residual receipts, $720 per unit reserve, 12-month reservation, $4,000 monitoring fee, Davis-Bacon and state prevailing wage (stricter applies), new construction ineligible. HCDS NOFA page shows NOFA 2026-03 (IHTF, HOME, HOME-ARP, CDBG, PLHA) due November 19, 2026 at 2:00 PM. New construction and supportive housing tags reflect the HOME capital NOFA, not the CDBG acquisition-rehab NOFA. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF show $1.8M CDBG, $2.5M HOME and $1.5M HOME-ARP due November 19, 2026 at 2:00 pm with no addenda; FY 2027-28 CDBG public facilities window closed October 30, 2026. Removed the unsourced June 2027 expectation for the next acquisition-rehab NOFA. Deadline refresh November 11, 2026: reread the HCDS NOFA page and NOFA 2026-03 PDF; applications still due November 19, 2026 at 2:00 pm, with no addendum, extension or cancellation posted.",
+   "last_audited": "2026-11-10",
+   "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C))."
+  }
+ },
+ {
+  "record_id": "c4c3170fac",
+  "audit_reason": "deadline_near",
+  "county_tag": "San Diego",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of San Diego",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "San Diego",
+   "confidence": "verified",
+   "program_name": "City of San Diego CDBG entitlement NOFA (FY2028 RFQ and RFP cycle) and HOME entitlement administered through SDHC",
+   "administering_agency": "City of San Diego Economic Development Department, Community Development Division, 1200 Third Ave., Suite 1400, MS 56D, San Diego 92101; CDBG@sandiego.gov, (619) 236-6700; HOME administered by SDHC",
+   "funding_type": "grant",
+   "typical_award_size": "FY2027 CDBG competitive categories: public services about $1.29M, community and economic development about $2.72M, nonprofit facility improvement $2.0M (March 2026 funding decision memos). Capital funds for affordable housing acquisition are deployed through Bridge to Home rounds (Round 5 used $18.38M CDBG for two acquisitions). City HOME: in FY2026, 113 of 709 affordable rental units built were HOME funded; HOME is combined with Affordable Housing Fund money in the SDHC NOFA.",
+   "per_unit_cap": "HOME per-unit subsidy limits apply to HOME units; CDBG category caps set annually.",
+   "affordability_requirement": "CDBG national objective (low and moderate income benefit); HOME units at or below 60 percent AMI rents for 15 to 20 years or longer under the SDHC NOFA (55 years).",
+   "eligible_project_types": [
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "FY2028 CDBG RFP proposals due January 15, 2027 (5:00 pm) via ED Grants, open only to organizations qualified through the RFQ, which closed November 6, 2026 (5:00 pm). CPAB scores posted March 5, 2027; Council action April to June 2027 with the FY2028 Annual Action Plan.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Developers rarely apply to the CDBG public services round; the relevant path is Bridge to Home (CDBG acquisition) and the SDHC NOFA (HOME). Federal cross-cutting rules (Davis-Bacon, NEPA, Section 3) attach. The County's Urban County CDBG and HOME Consortium (county records) do not cover the City of San Diego, which is its own entitlement and participating jurisdiction. FY2026 CAPER and FY2027 Annual Action Plan are posted on the CDBG page.",
+   "source_url": "https://www.sandiego.gov/cdbg",
+   "record_id": "c4c3170fac",
+   "cycle_notes": "Annual two-phase CDBG NOFA (RFQ then RFP). FY2028: RFQ released October 5, 2026 and closed November 6, 2026; qualification results December 2, 2026; RFP released to qualified organizations December 7, 2026 with a mandatory virtual workshop December 8, 2026; proposals due January 15, 2027. All dates subject to change per the City timeline.",
+   "eligible_project_detail": [
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing",
+    "nonprofit facilities"
+   ],
+   "next_deadline_date": "2027-01-15",
    "deadline_check": "future_date",
    "link_status": "ok",
-   "audit_note": "Spot check Nov 9, 2026: NOFA 2026-01 confirms $1.7M CDBG, release June 1, 2026, due July 10, 2026, award November 2026, 80% AMI, 55 years, 3% simple 55-year 50% residual receipts, $720 per unit reserve, 12-month reservation, $4,000 monitoring fee, Davis-Bacon and state prevailing wage (stricter applies), new construction ineligible. HCDS NOFA page shows NOFA 2026-03 (IHTF, HOME, HOME-ARP, CDBG, PLHA) due November 19, 2026 at 2:00 PM. New construction and supportive housing tags reflect the HOME capital NOFA, not the CDBG acquisition-rehab NOFA. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF show $1.8M CDBG, $2.5M HOME and $1.5M HOME-ARP due November 19, 2026 at 2:00 pm with no addenda; FY 2027-28 CDBG public facilities window closed October 30, 2026. Removed the unsourced June 2027 expectation for the next acquisition-rehab NOFA.",
+   "audit_note": "Nov 9, 2026 spot check: FY26 CAPER says the 709 units with 113 HOME-assisted units are under construction, not built in FY2026. Bridge to Home has used $53.1M CDBG through FY2026 across seven rounds. The FY2028 RFQ closed November 6, 2026, so only organizations qualified through it can submit the January 15, 2027 RFP. Deadline refresh November 10, 2026: FY2028 CDBG NOFA Timeline PDF confirms all dates; the recorded December 7, 2026 date is the RFP release, so next_deadline now leads with the January 15, 2027 proposal deadline.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C))."
   }
  },
  {
   "record_id": "c6334d3f5e",
-  "audit_reason": "deadline_near",
+  "audit_reason": "deadline_past",
   "county_tag": "San Diego",
   "record": {
    "level": "county",
@@ -649,16 +1076,16 @@
     "supportive housing"
    ],
    "next_deadline_date": "2026-11-19",
-   "deadline_check": "future_date",
+   "deadline_check": "past_date",
    "link_status": "ok",
-   "audit_note": "Nov 9, 2026 spot check: Attachment C shows Genesis (9 units, $1,350,000 IHTF) at about $150,000 per unit, above the $112,000 top of the per-unit range in per_unit_cap, and Vista Lane at about $1,300 per unit; about 15 of 36 loans are under $3 million. Not material to screening. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted. The NOFA lists $9.0M IHTF.",
+   "audit_note": "Nov 9, 2026 spot check: Attachment C shows Genesis (9 units, $1,350,000 IHTF) at about $150,000 per unit, above the $112,000 top of the per-unit range in per_unit_cap, and Vista Lane at about $1,300 per unit; about 15 of 36 loans are under $3 million. Not material to screening. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted. The NOFA lists $9.0M IHTF. Deadline refresh November 11, 2026: reread the HCDS NOFA page and NOFA 2026-03 PDF; applications still due November 19, 2026 at 2:00 pm, with no addendum, extension or cancellation posted.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "County of San Diego HCDS NOFA 2026-03 (Capital IHTF, HOME, HOME-ARP, CDBG and PLHA), section 9 Prevailing Wage Rates/Davis-Bacon: all developments funded through this NOFA process are public works within the meaning of Labor Code 1720 and the applicant, developer and owner must comply with state prevailing wage law (Labor Code 1770 et seq.); federal Davis-Bacon also applies where HOME (12+ assisted units) or CDBG funds are used. https://www.sandiegocounty.gov/content/dam/sdc/sdhcd/new-docs/CD/01%20NOFA_2026-03_Capital_IHTF_HOME_FINAL.pdf"
   }
  },
  {
   "record_id": "e52ac0a3fc",
-  "audit_reason": "deadline_near",
+  "audit_reason": "deadline_past",
   "county_tag": "San Diego",
   "record": {
    "level": "county",
@@ -695,61 +1122,16 @@
     "homeownership"
    ],
    "next_deadline_date": "2026-11-19",
-   "deadline_check": "future_date",
+   "deadline_check": "past_date",
    "link_status": "ok",
-   "audit_note": "Spot check Nov 9, 2026: HCD 2024-2028 PLHA NOFA lists San Diego County $1,389,802 and $1,488,682 and $8,686,263 five-year estimate (City of San Diego $4,064,317 and $4,353,481). NOFA 2026-03 lists $1.2M PLHA, due November 19, 2026. Prevailing wage true is uncited (no PLHA or NOFA rule named); add a basis in a PW citation pass. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted. The NOFA lists $1.2M PLHA.",
+   "audit_note": "Spot check Nov 9, 2026: HCD 2024-2028 PLHA NOFA lists San Diego County $1,389,802 and $1,488,682 and $8,686,263 five-year estimate (City of San Diego $4,064,317 and $4,353,481). NOFA 2026-03 lists $1.2M PLHA, due November 19, 2026. Prevailing wage true is uncited (no PLHA or NOFA rule named); add a basis in a PW citation pass. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted. The NOFA lists $1.2M PLHA. Deadline refresh November 11, 2026: reread the HCDS NOFA page and NOFA 2026-03 PDF; applications still due November 19, 2026 at 2:00 pm, with no addendum, extension or cancellation posted.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "County of San Diego HCDS NOFA 2026-03, which awards the County PLHA formula funds alongside IHTF and HOME, section 9: all developments funded through this NOFA process are public works within the meaning of Labor Code 1720 and must pay state prevailing wage. The County adds this term; HCD's 2024-2028 PLHA Formula Guidelines contain none. https://www.sandiegocounty.gov/content/dam/sdc/sdhcd/new-docs/CD/01%20NOFA_2026-03_Capital_IHTF_HOME_FINAL.pdf"
   }
  },
  {
-  "record_id": "019fa873d8",
-  "audit_reason": "deadline_near",
-  "county_tag": "San Joaquin",
-  "record": {
-   "level": "city",
-   "jurisdiction": "City of Stockton",
-   "date_researched": "2026-11-08",
-   "research_pass": "3_city",
-   "county_tag": "San Joaquin",
-   "confidence": "verified",
-   "program_name": "Prohousing Designation and Prohousing Incentive Pilot (PIP) funds, City of Stockton (2023 designation, 2026 renewal application, PIP Rounds 1 to 4)",
-   "administering_agency": "City of Stockton Housing, Homelessness, Events and Parking Department with HCD",
-   "funding_type": "grant",
-   "typical_award_size": "Stockton received $2,370,000 in PIP funds from the first PIP round (NOFA December 15, 2022) after its 2023 designation (one of 22 jurisdictions then designated). Stockton applied for PIP Round 4 (NOFA September 30, 2025; $1,000,000 base plus up to $500,000 bonus) but HCD's Round 4 awardee list shows it unfunded (Prohousing score 38, deprioritized under Guidelines Section 401(D) for receiving a prior award). PIP funds are placed in the Housing NOFA for predevelopment, construction, acquisition, rehabilitation or capitalized operating subsidies for households up to 120% AMI, and PIP was part of the $4.55 million 2024 property acquisition NOFA. The 2026 renewal application is out for public comment November 2 to December 8, 2026 (Council hearing December 8, 2026, 1:00 PM) and would keep the City eligible for PIP and HHAP through 2029.",
-   "per_unit_cap": "None published.",
-   "affordability_requirement": "PIP: affordable to extremely low through moderate income households, or workforce housing up to 120% AMI (150% in high-cost areas); City NOFA covenants apply.",
-   "eligible_project_types": [
-    "new construction",
-    "acquisition-rehab",
-    "preservation",
-    "predevelopment"
-   ],
-   "application_cycle": "annual NOFA",
-   "next_deadline": "No open City round as of November 9, 2026: PIP money reaches developers only through the City Housing NOFA, and no 2026 Housing NOFA is posted. Prohousing renewal public hearing December 8, 2026. HCD PIP Round 5 is open to designated jurisdictions October 13, 2026 through March 31, 2027, with awards estimated June 2027.",
-   "prevailing_wage_trigger": "unclear",
-   "layering_notes": "Designation also gives Stockton projects scoring preference in state competitive programs (AHSC, IIG, MHP, HHAP), which helps the local stack indirectly. Stockton Measure M (Strong Communities sales tax) funds libraries and recreation, not housing, and Measure W funds public safety; neither is a housing source despite appearing in the brief. Read from the City housing page, which also lists the 2025-2029 Consolidated Plan and 2026-27 AAP documents.",
-   "source_url": "https://www.stocktonca.gov/business/economic_development/housing_index.php",
-   "record_id": "019fa873d8",
-   "cycle_notes": "",
-   "eligible_project_detail": [
-    "new construction",
-    "acquisition-rehab",
-    "site acquisition",
-    "preservation",
-    "capitalized operating reserves"
-   ],
-   "next_deadline_date": "2026-12-08",
-   "deadline_check": "future_date",
-   "link_status": "ok",
-   "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. HCD Prohousing Incentive Program Final Guidelines (2026) and PIP NOFA Round 5 contain no prevailing wage provision, and the City housing page and staff report state none. PIP grants are public funds under 1720(b)(1). https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/pip-final-guidelines-2026.pdf",
-   "audit_note": "City spot check Nov 9, 2026: typical_award_size said the Round 4 award decision was pending; HCD's PIP Round 4 awardee list shows Stockton unfunded (score 38, deprioritized for a prior award). next_deadline said the City NOFA was expected about October 2026 and Round 4 was pending; changed to No open City round, with HCD PIP Round 5 open through March 31, 2027. The $2,370,000 first-round award is confirmed on the HCD 2023 awardee list. Deadline refresh November 10, 2026: City Housing page (updated November 9, 2026) confirms the 2026 Prohousing renewal comment period November 2 to December 8, 2026 and the Council public hearing December 8, 2026 at 1:00 PM, and still posts no Housing NOFA; HCD PIP page confirms Round 5 open October 13, 2026 through March 31, 2027 with awards estimated June 2027.",
-   "last_audited": "2026-11-10"
-  }
- },
- {
   "record_id": "247db77da2",
-  "audit_reason": "deadline_near",
+  "audit_reason": "deadline_past",
   "county_tag": "San Joaquin",
   "record": {
    "level": "county",
@@ -785,58 +1167,64 @@
     "operating support for existing supportive housing"
    ],
    "next_deadline_date": "2026-11-20",
-   "deadline_check": "future_date",
+   "deadline_check": "past_date",
    "link_status": "ok",
-   "audit_note": "Tier 4: the earlier text gave $2,042,849.90 each for permanent housing rapid rehousing and services on the County and CoC lines; the local NOFA shows $485,967.47 (County) and $519,021.62 (CoC) per permanent housing category, so the $2.04M figure appears to be a regional total. Deadline, eligibility and Housing First terms match. prevailing_wage_trigger false is uncited; HHAP-6 local NOFA funds operations, services, rental assistance and prevention only, with no capital. Deadline refresh November 10, 2026: the County Neighborhood Preservation page still posts the HHAP-6 NOFA and application form with no addendum or extension; the NOFA states applications are due 2:00 pm Friday, November 20, 2026.",
+   "audit_note": "Tier 4: the earlier text gave $2,042,849.90 each for permanent housing rapid rehousing and services on the County and CoC lines; the local NOFA shows $485,967.47 (County) and $519,021.62 (CoC) per permanent housing category, so the $2.04M figure appears to be a regional total. Deadline, eligibility and Housing First terms match. prevailing_wage_trigger false is uncited; HHAP-6 local NOFA funds operations, services, rental assistance and prevention only, with no capital. Deadline refresh November 10, 2026: the County Neighborhood Preservation page still posts the HHAP-6 NOFA and application form with no addendum or extension; the NOFA states applications are due 2:00 pm Friday, November 20, 2026. Deadline refresh November 11, 2026: HHAP-6 application PDF re-read: applications due 2pm Friday, November 20, 2026; Neighborhood Preservation page lists only the application form and public notice, with no addendum or extension.",
    "last_audited": "2026-11-10",
    "prevailing_wage_basis": "24 CFR 578.99(h): the Davis-Bacon Act does not apply to the CoC program. The County and SJCoC HHAP Round 6 local NOFA funds permanent housing operating costs and services, rental assistance and rapid rehousing, interim housing operations and services, and prevention and diversion; none is construction, and Labor Code 1720(a)(1) covers construction only. https://www.law.cornell.edu/cfr/text/24/578.99"
   }
  },
  {
-  "record_id": "ce5d41a532",
-  "audit_reason": "deadline_near",
+  "record_id": "aa68f3b18e",
+  "audit_reason": "recheck",
   "county_tag": "San Joaquin",
   "record": {
    "level": "city",
-   "jurisdiction": "City of Manteca",
+   "jurisdiction": "City of Stockton",
    "date_researched": "2026-11-08",
    "research_pass": "3_city",
    "county_tag": "San Joaquin",
    "confidence": "verified",
-   "program_name": "Density Bonus and Other Incentives, Manteca Municipal Code Chapter 17.72 (Ord. 1501, 2011) and Draft Zoning Code Update (public review October 22 to November 21, 2026)",
-   "administering_agency": "City of Manteca Development Services Department, Planning Division",
-   "funding_type": "density bonus",
-   "typical_award_size": "Requirement and entitlement incentive, not a subsidy. One density bonus with concessions per Government Code 65915 for 10% lower income, 5% very low income, senior or 10% moderate for-sale units; parking caps of 1 space (0-1 bedroom), 2 (2-3 bedrooms), 2.5 (4 or more bedrooms); waivers of standards that physically preclude the project; density bonus agreement required; pro forma review consultant paid by applicant unless nonprofit. The Draft Zoning Code Update (implementing the 2043 General Plan and 6th Cycle Housing Element) rewrites 17.72 and the 17.200 density bonus definitions and makes Council the approval authority.",
-   "per_unit_cap": "Not applicable.",
-   "affordability_requirement": "State density bonus thresholds; continued affordability per Government Code 65915 (55 years rental) under the agreement required by 17.72.030.",
+   "program_name": "CDBG, HOME and ESG entitlements, City of Stockton (2026-27 Annual Action Plan, CDBG/ESG NOFA and Real Property Acquisition NOFA)",
+   "administering_agency": "City of Stockton Housing, Homelessness, Events and Parking Department (formerly Economic Development Department Housing Division)",
+   "funding_type": "grant",
+   "typical_award_size": "2026-27 allocations: CDBG $3,229,216 plus about $350,000 program income, HOME $1,382,561, ESG $284,821. HOME budget: $1,324,906 HOME Housing Loans for multifamily rehab or new construction, $207,384 CHDO set-aside, $150,000 program delivery, $138,256 admin. CDBG largely to public infrastructure ($4,914,998 with carryover) and public services; 2026-27 CDBG/ESG public service NOFA awarded $498,509 CDBG and $262,528 ESG to nonprofits. 2024 Real Property Acquisition NOFA offered about $4,551,524 of CDBG and PIP for nonprofit site acquisition (5 applications, $10.0 million requested; awards included $1,500,000 to Parents by Choice for transitional youth housing at 523 E. Main and up to $800,000 CDBG to STAND for scattered-site acquisition).",
+   "per_unit_cap": "HOME per-unit subsidy limits (24 CFR 92.250); no local cap.",
+   "affordability_requirement": "HOME rents and incomes (at or below 60% AMI for rental, 15% CHDO set-aside), CDBG national objective, ESG homeless eligibility. HOME preference policy (2024, in 2025-2029 Consolidated Plan) favors projects serving targeted populations named in the Consolidated Plan.",
    "eligible_project_types": [
     "new construction",
-    "senior housing",
-    "mixed-use"
+    "acquisition-rehab",
+    "supportive housing",
+    "predevelopment",
+    "services/operations"
    ],
-   "application_cycle": "rolling",
-   "next_deadline": "No application deadline; applies at entitlement. The Draft Zoning Code Update public review period runs October 22 through November 21, 2026 per the City Title 17 page (the draft's cover lists November 22, 2026); comments to planning@manteca.gov. The Planning Commission public hearing notice and General Plan Update EIR Addendum are listed on the City page but not yet posted, and no adoption date is stated.",
-   "prevailing_wage_trigger": "false",
-   "layering_notes": "Manteca's 2011 chapter has not kept pace with state law (no 50% or 100% bonus tiers, old parking ratios), so state law controls in practice; the pending Zoning Code Update should fix this. Section 17.72.030.G still references a Chapter 17.32 Affordable Housing Requirements that no longer exists in the code (see next record). Manteca has no local trust fund, in-lieu fund or NOFA, so the land-use incentive plus County and regional sources (Urban County CDBG and HOME, SJRHF, HACSJ PBVs, BHSA) are the whole local layer. Read from the zoneomics mirror of Title 17 (ecode360 blocks scripts); the City's Title 17 page confirms the update schedule.",
-   "source_url": "https://ecode360.com/44092704",
-   "record_id": "ce5d41a532",
-   "cycle_notes": "Entitlement provision, no funding round.",
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 11, 2026. HOME and other housing capital are awarded through the annual Housing NOFA (see NOFA record), and no 2026 Housing NOFA is posted. The CDBG/ESG public service NOFA runs each winter for awards in April (2026-27 awards approved April 2026); 2027-28 AAP draft expected spring 2027.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Stockton is its own HUD entitlement and HOME participating jurisdiction, so it is outside the San Joaquin Urban County CDBG/HOME program (county record) and County HOME cannot be used inside Stockton city limits. HOME match is currently 100% waived by HUD. HOME money is the backbone of the City Housing NOFA and has been combined with PLHA, LMIHF, HHAP and PIP in every recent award. CDBG has been used for land acquisition NOFAs for nonprofits, which is unusual in the region. HACSJ has secured City NOFA funds for its DCDC projects (Danny Drive, Sierra Vista). Draft 2026-27 AAP read from the Stockton Legistar attachment; the City housing page lists the same plans.",
+   "source_url": "https://legistar1.granicus.com/stockton/attachments/b79ff976-94f8-4817-ad9f-c36ef89e48dc.pdf",
+   "record_id": "aa68f3b18e",
+   "cycle_notes": "Substantial Amendments to the 2025-2029 Consolidated Plan and 2026-27 AAP (file 26-1157, matter 17014) reprogram $966,154.50 of CDBG from public infrastructure to HACSJ public housing modernization. Comment period ran October 9 to November 10, 2026 and the Council public hearing was set for November 10, 2026 at 1:00 PM. As of November 11, 2026 Legistar shows the matter as Agenda Ready with no passed date and draft minutes unpublished, so the Council outcome is not yet recorded. Recheck after minutes post.",
    "eligible_project_detail": [
     "new construction",
-    "senior housing",
-    "mixed-use",
-    "common interest development (moderate income)"
+    "acquisition-rehab",
+    "site acquisition",
+    "public facilities",
+    "public services",
+    "homeless services"
    ],
-   "next_deadline_date": "2026-11-21",
-   "deadline_check": "future_date",
-   "prevailing_wage_basis": "Labor Code 1720(a)(1) (california.public.law/codes/labor_code_section_1720): public works means construction paid for in whole or in part out of public funds. A density bonus under Gov. Code 65915 grants units, concessions and waivers of standards, not public funds, so the bonus itself does not trigger prevailing wage. Wages may still apply through other public financing or through streamlining laws that require them (for example SB 423 or AB 2011).",
-   "last_audited": "2026-11-10",
-   "audit_note": "City spot check Nov 9, 2026: source_url moved from the zoneomics mirror to the official ecode360 Manteca code (Chapter 17.72), which the auditor opened and matched. Deadline refresh November 10, 2026: the City Title 17 page shows the Draft Zoning Code Update review period still open through November 21 (draft cover says November 22, 2026), so the earlier text saying the period had closed and that a Planning Commission hearing was noticed was wrong; the hearing notice is listed without a link. The City page now links Title 17 at ecode360.com/46033517."
-  }
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "HOME: 24 CFR 92.354 Davis-Bacon applies to rental projects with 12 or more HOME-assisted units. CDBG: Davis-Bacon applies to residential construction with 8 or more units financed with CDBG (42 U.S.C. 5310, 24 CFR 570.603). ESG operations and services do not trigger it.",
+   "audit_note": "Tier 4: 2026-27 draft AAP (Attachment F) re-read; CDBG $3,229,216, HOME $1,382,561, ESG $284,821, program income $350,000, HOME line items $1,324,906, $207,384, $150,000 and $138,256, CDBG infrastructure $4,914,998 and the HOME preference policy match. Legistar shows the Consolidated Plan and AAP substantial amendment hearing (file 17014) set for the November 10, 2026 Council meeting. NOFA award figures were not re-read in this pass. Deadline refresh November 10, 2026: Stockton Legistar confirms the substantial amendment public hearing (file 26-1157, matter 17014) on the November 10, 2026 Council agenda; Exhibit 3 shows CDBG Public Facility and Infrastructure Improvements reduced from $4,932,309 to $3,966,155 and $966,154.50 added for Public Housing Modernization, pending Council action. typical_award_size left unchanged until the amendment is adopted. Deadline refresh November 11, 2026: Legistar API shows matter 17014 status Agenda Ready, passed date empty, November 10 meeting minutes draft and not published; City housing page (updated November 9, 2026) still describes the hearing as pending. Outcome not confirmed; typical_award_size left unchanged until adoption is confirmed.",
+   "last_audited": "2026-11-10"
+  },
+  "recheck_note": "Stockton: file 26-1157 (matter 17014) outcome not posted as of November 15, 2026 (minutes draft). Check passed status once November 10 minutes post."
  },
  {
   "record_id": "6e33f1967b",
-  "audit_reason": "deadline_near",
+  "audit_reason": "deadline_past",
   "county_tag": "San Mateo",
   "record": {
    "level": "city",
@@ -871,54 +1259,883 @@
     "affordable ownership"
    ],
    "next_deadline_date": "2026-11-20",
-   "deadline_check": "future_date",
+   "deadline_check": "past_date",
    "link_status": "blocked",
    "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. Local loans can be public funds under 1720(b)(1), (b)(4) or (b)(5), but 1720(c)(5)(E) exempts privately owned residential projects whose only public participation is below-market loans with at least 40% of units restricted for 20 or more years at 80% AMI or below, and 1720(c)(3) exempts de minimis subsidy. The Menlo Park NOFA page and 2026 draft NOFA announcement contain no prevailing wage term. https://california.public.law/codes/labor_code_section_1720",
-   "audit_note": "PW citation pass Nov 9, 2026: no program rule found stating prevailing wage applies; changed true to unclear because only the general 1720(b) public-funds definition supports it. Deadline refresh November 10, 2026: NOFA page read; applications still due 5 p.m. Friday, November 20, 2026 on PlanetBids, about $4 million available, no addenda or extension listed.",
+   "audit_note": "PW citation pass Nov 9, 2026: no program rule found stating prevailing wage applies; changed true to unclear because only the general 1720(b) public-funds definition supports it. Deadline refresh November 10, 2026: NOFA page read; applications still due 5 p.m. Friday, November 20, 2026 on PlanetBids, about $4 million available, no addenda or extension listed. Deadline refresh November 11, 2026: Menlo Park NOFA page (opened via WebFetch) still shows applications due 5 p.m. Friday, November 20, 2026 on PlanetBids, about $4 million available, no addendum or extension; Housing Commission and Council dates still TBD.",
    "last_audited": "2026-11-10"
   }
  },
  {
-  "record_id": "4c38ec9433",
+  "record_id": "580a6f688d",
+  "audit_reason": "recheck",
+  "county_tag": "Santa Clara",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Sunnyvale",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Santa Clara",
+   "confidence": "verified",
+   "program_name": "Inclusionary Below Market Rate Housing Program, Municipal Code Chapters 19.67 (ownership) and 19.77 (rental), BMR in-lieu fees (Council Priority Project HO-9)",
+   "administering_agency": "City of Sunnyvale Community Development Department, Housing Division",
+   "funding_type": "regulatory requirement",
+   "typical_award_size": "Requirement, not a subsidy. 15 percent of units must be deed-restricted BMR units distributed through the project: rental projects of 3 or more units (5 percent very low income and 10 percent low income) and ownership projects of 7 or more units (all 15 percent moderate income); 100 percent affordable projects are exempt. The 2026 Strategic Economics feasibility study found 20 percent is not supportable, so staff recommend keeping 15 percent and converting fees: ownership in-lieu fee from 7 percent of sales price (about $70 per square foot) to $93 per square foot for 7 or more units; rental in-lieu fee from $33 to $93 per square foot for 7 or more units and from $16.50 to $46.50 per square foot for 3 to 6 units; four-year review cycle added to Council Policy 2.3.3. Fees deposit to the Housing Mitigation Fund. Alternative compliance plans require Council approval (2025 examples: 777 Sunnyvale-Saratoga Road, 1124 West El Camino Real). Ordinance 3239-25 (March 2025) allows reduced requirements for qualifying retail preservation projects in low and moderate resource areas. Inventory: 366 BMR rental, 516 BMR ownership and 1,768 units in 100 percent affordable developments.",
+   "per_unit_cap": null,
+   "affordability_requirement": "Rental BMR units: 15 percent of units, split 5 percent very low income and 10 percent low income, for projects of 3 or more rental units. Ownership BMR units: 15 percent of units at moderate income for projects of 7 or more ownership units. MTC TOC policy minimums (15 percent, rental average 80 percent AMI or less, ownership average 120 percent AMI or less) are met.",
+   "eligible_project_types": [
+    "new construction",
+    "mixed-income",
+    "homeownership"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "No application deadline; the requirement applies at entitlement. The ordinance converting the ownership BMR in-lieu fee to a square-foot fee (file 26-0862) was introduced on November 10, 2026 by a 6-0-1 vote, and second reading and adoption of Ordinance No. 3263-26 (file 26-0886) is on the November 17, 2026 consent calendar. The ordinance takes effect 30 days after adoption (December 17, 2026 if adopted November 17, 2026). Proposed fees: $93 per square foot for rental and ownership projects of 7 or more units and $46.50 per square foot for rental projects of 3 to 6 units, set by Council resolution; adoption of that fee resolution is not yet recorded. Next full review in four years under amended Council Policy 2.3.3.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "The in-lieu fee increase (nearly triple for rental) will push more market-rate projects to build units on site and will enlarge the Housing Mitigation Fund NOFA pool in the meantime. Affordable developers benefit indirectly through the NOFA and through BMR alternative compliance partnerships (off-site units). State density bonus applies on top of the 15 percent. Sunnyvale also reduced park dedication in-lieu fees for affordable and DUO projects in 2024. sunnyvale.ca.gov returns 403 to automated access; the report was read from the Legistar attachment host.",
+   "source_url": "https://legistar.granicus.com/Sunnyvale/attachments/85abe478-af93-4b8d-a3c1-7847537f91cc.pdf",
+   "record_id": "580a6f688d",
+   "cycle_notes": "Standing requirement, no application cycle. In-lieu fees are set by Council resolution and adjusted annually for inflation. Ordinance amending SMC 19.67.100 so the ownership in-lieu fee equals the amount in the annual fee resolution was introduced November 10, 2026 (6-0-1) and set for adoption as Ordinance No. 3263-26 on November 17, 2026; it takes effect 30 days after adoption. November 10, 2026 minutes not yet published.",
+   "eligible_project_detail": [
+    "new construction",
+    "mixed-income rental",
+    "for-sale"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "Labor Code 1720(a)(1) (california.public.law/codes/labor_code_section_1720): public works means construction paid for in whole or in part out of public funds. This program is a requirement imposed on private development and provides no public funds, so it does not itself trigger prevailing wage. Wages may still apply through other public financing on the project.",
+   "last_audited": "2026-11-15",
+   "audit_note": "City spot check Nov 9, 2026: Old: 15 percent applies to rental and ownership projects of 7 or more units, fewer than 7 exempt, rental BMR units at low income. New: Table 2 of the October 12, 2026 report shows rental applies to 3 or more units (15 percent on site: 5 percent very low income, 10 percent low income; small rental in-lieu fee $16.50 per square foot for 3 to 6 units, $33 for 7 or more) and ownership to 7 or more units (15 percent moderate income, in-lieu 7 percent of sales price). Proposed fees and the November 10, 2026 Council hearing date confirmed. Deadline refresh November 10, 2026: the Council hearing date is today, so treated as past. Read the November 10, 2026 agenda item 26-0862 report, draft resolution and draft ordinance on Legistar. The draft ordinance takes effect 30 days after adoption; the earlier note that fees take effect 60 days after adoption was not supported by these documents. Planning Commission (7-0) and HHSC (5-0) recommended Alternative 1. Council action not yet posted. Deadline refresh November 11, 2026: Sunnyvale Legistar matter 26-0862 (via API client sunnyvaleca) shows status Public Hearing/General Business, no passed or enactment date, last modified before the November 10 meeting; the City Council calendar lists minutes, packet and video for November 10, 2026 as not available. Outcome of the introduction vote not yet published; recheck after the November 17, 2026 Council meeting or when minutes post. Recheck November 15, 2026: Legistar file 26-0886 (Ordinance No. 3263-26, November 17, 2026 consent calendar) report states the ordinance was introduced on November 10, 2026 by a 6-0-1 vote; the ordinance attachment sets the effective date 30 days after adoption. Fee resolution action and adoption vote not yet recorded; recheck after November 17, 2026."
+  },
+  "recheck_note": "Sunnyvale: confirm adoption of Ordinance No. 3263-26 (file 26-0886) on the November 17, 2026 consent calendar and the effective date (30 days after adoption), and whether the in-lieu fee resolution ($93 and $46.50 per square foot, file 26-0862) was adopted November 10."
+ },
+ {
+  "record_id": "62b9f1964d",
   "audit_reason": "deadline_near",
+  "county_tag": "Santa Cruz",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Santa Cruz",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Santa Cruz",
+   "confidence": "verified",
+   "program_name": "Prohousing Designation (awarded August 4, 2023; renewal application 2026, Resolution NS-30,681) and Downtown Library and Affordable Housing Project on City Lot 4",
+   "administering_agency": "City of Santa Cruz Economic Development and Housing (Housing Division) with the Planning Division",
+   "funding_type": "policy/designation",
+   "typical_award_size": "Not a direct subsidy. The designation (57 points, 7th highest of 47 jurisdictions as of April 2024) gives City projects scoring preference or priority processing in AHSC, Infill Infrastructure Grant, Transformative Climate Communities and other state programs and made the City eligible for Prohousing Incentive Program Round 2 ($9.5 million statewide pool). Example: the Downtown Library and Affordable Housing Project on City-owned Lot 4 (Cathcart, Cedar and Lincoln Streets) received a $33.5M AHSC award, a $55.1M TCAC tax credit award and $55.6M of CDLAC bond authority for 124 units (all affordable except one manager unit) above a new library funded by Measure S, with child care, 240 parking spaces and a $250,000 Economic Development Trust Fund contribution for the farmers market. The 2023 designation expires January 1, 2027; the City applied for renewal in 2026.",
+   "per_unit_cap": "Not applicable.",
+   "affordability_requirement": "Not applicable to the designation; the Lot 4 housing is 100% affordable (income levels not stated on the project page; Eden Housing manages the interest list for studio to three-bedroom units).",
+   "eligible_project_types": [
+    "new construction",
+    "mixed-use",
+    "services/operations"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "Renewal decision by HCD pending; current designation valid through January 1, 2027. Lot 4 housing framing was underway on levels 4 through 8 as of the latest project update, with completion dates not stated.",
+   "prevailing_wage_trigger": "unclear",
+   "layering_notes": "Prohousing points are additive to the AHTF and HOME layers and have been decisive for Santa Cruz downtown projects competing in AHSC. The City disposes of its own land for 100% affordable projects (Lot 4, Pacific Station North 125 units and Pacific Station South 70 units with Santa Cruz Community Health and Dientes, 119 Lincoln Street ground lease) and accepts land dedications from market-rate developers under Measure O (Anton Pacific). Santa Cruz County does not hold a Prohousing designation in the records compiled; Watsonville, Capitola and Scotts Valley pages opened this pass do not mention one. The Prohousing page, the May 2024 Economic Development journal article and the Downtown Library project page were opened; the 2026 resolution PDF returned 403 to scripted access.",
+   "source_url": "https://www.santacruzca.gov/Government/City-Departments/Community-Development/Housing-Assistance-Information-and-Resources/Prohousing-Designation-Program",
+   "record_id": "62b9f1964d",
+   "cycle_notes": "",
+   "eligible_project_detail": [
+    "new construction",
+    "city-owned land dispositions",
+    "mixed-use with public facilities"
+   ],
+   "next_deadline_date": "2027-01-01",
+   "deadline_check": "future_date",
+   "link_status": "blocked",
+   "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. The Prohousing Designation itself pays no construction cost (Labor Code 1720(a)(1)). The Downtown Library and Affordable Housing Project sits on City-owned Lot 4 and is layered with a City-funded library, City land and state awards; any wage obligation comes from those sources, their 1720(b)(3) land terms and award conditions, not from the designation. https://california.public.law/codes/labor_code_section_1720",
+   "audit_note": "PW citation pass Nov 9, 2026: true was not tied to a rule; the designation provides no funds and project-level wages depend on the library, land and state award terms. Changed to unclear.",
+   "last_audited": "2026-11-09"
+  }
+ },
+ {
+  "record_id": "46ca5946a2",
+  "audit_reason": "recheck",
+  "county_tag": "Solano",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Vallejo",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Solano",
+   "confidence": "verified",
+   "program_name": "Vallejo Inclusionary Housing Ordinance (Municipal Code Chapter 16.216, Affordable Housing Requirements; Housing Element Program B 2.1.1)",
+   "administering_agency": "City of Vallejo Planning and Development Services Department, Long Range Planning (Hector Rojas, 707-553-7283)",
+   "funding_type": "regulatory requirement",
+   "typical_award_size": "Requirement, not a subsidy. Introduced October 27, 2026; Council directed the Planning Commission version: applies to residential projects of 10 or more units; rental projects provide 4% affordable (2% very low, 2% low); ownership projects of 10 to 100 units 7% (4% low, 3% moderate), over 100 units 10% (6% low, 4% moderate). Staff had proposed a 20-unit threshold with 5% rental (1% VLI, 4% LI). In-lieu fee may be paid for some or all units, set by a later Council resolution and deposited in a separate City affordable housing fund; fractional units under 0.50 may be paid as fee. Alternatives: off-site units in the same census tract, rental units in ownership projects. EPS feasibility (March 13, 2026) found a subsidy gap of about $369,000 per very low-income apartment and $471,614 per low-income single-family unit, which are the equivalent in-lieu fee ceilings. Effective 90 days after final passage. Exemptions: disaster rebuilds, ADUs, residential care facilities, applications complete before the effective date.",
+   "per_unit_cap": "Not applicable.",
+   "affordability_requirement": "Rental units at 30% of HCD income limits less utilities (2026 Solano three-person limits: VLI $61,850, LI $98,950, MOD $134,550); 55-year minimum covenants for rental and ownership units; Affordable Housing Plan and recorded Affordable Housing Agreement required; one-for-one replacement of demolished deed-restricted units.",
+   "eligible_project_types": [
+    "mixed-income",
+    "market-rate (compliance)"
+   ],
+   "application_cycle": "rolling",
+   "next_deadline": "No application deadline; regulatory requirement. The City project page (checked as of November 10, 2026) shows second reading and adoption set for the Council meeting that day; the outcome was not yet posted. If adopted, it takes effect 90 days after final passage (about February 2027), and staff will return with an in-lieu fee resolution before then. A Commercial Linkage Fee draft follows adoption, no date set.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "Vallejo's RHNA is 2,900 units with 1,446 lower and moderate units still unmet after 2025. This is the first inclusionary ordinance in Solano County; its in-lieu fund will be a new, small local gap source alongside the Housing Successor LMIHAF (separate record). Developers of 10+ unit rentals should model 4% affordable units or the fee once set. Underwriting in Vallejo is weak (EPS found rental yields of 4.7% to 5.0% against a 5.5% threshold), so the fee is expected to be modest. Staff report and draft ordinance opened on the City's inclusionary project page.",
+   "source_url": "https://www.cityofvallejo.net/common/pages/GetFile.ashx?key=ovFGARsP",
+   "record_id": "46ca5946a2",
+   "cycle_notes": "",
+   "eligible_project_detail": [
+    "market-rate residential projects (compliance)",
+    "mixed-income projects",
+    "off-site affordable units"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "Labor Code 1720(a)(1) reaches only construction paid for in whole or in part out of public funds, and 1720(c)(1) exempts private residential projects on private property unless built under an agreement with a state agency, redevelopment or successor agency, or local public housing authority; this inclusionary ordinance (Chapter 16.216) provides no public funds, so it does not by itself trigger prevailing wage. Any public loan, grant, land write-down or fee waiver layered on a project is assessed separately under 1720(b). https://california.public.law/codes/labor_code_section_1720",
+   "last_audited": "2026-11-10",
+   "audit_note": "Deadline refresh November 10, 2026: Project page confirms the second reading was scheduled for November 10, 2026; adoption result not yet posted, recheck after the meeting. Deadline refresh November 11, 2026: Could not find the November 10, 2026 second reading outcome on an official City of Vallejo page: the inclusionary project page path tried returned 404, Vallejo has no Legistar API client, and the project page PDF (key ovFGARsP) text could not be read. The Vallejo Sun (October 29, 2026) reports a 5-1 introduction vote on October 27, 2026 with a 90-day effective date after final approval, and says a second vote is pending; no adoption or effective date confirmed. Keep next_deadline and cycle_notes unchanged; recheck the City agenda and minutes."
+  },
+  "recheck_note": "Vallejo: November 10, 2026 adoption result for Chapter 16.216 not posted as of November 15. Check CivicClerk (vallejoca.api.civicclerk.com/v1/Meetings) for minutes or action, record the effective date (90 days after final passage), and look for the in-lieu fee resolution."
+ },
+ {
+  "record_id": "c3e0077f15",
+  "audit_reason": "deadline_near",
+  "county_tag": "Ventura",
+  "record": {
+   "level": "city",
+   "jurisdiction": "City of Thousand Oaks",
+   "date_researched": "2026-11-08",
+   "research_pass": "3_city",
+   "county_tag": "Ventura",
+   "confidence": "verified",
+   "program_name": "Thousand Oaks CDBG entitlement (HOME and PLHA through Ventura County)",
+   "administering_agency": "City of Thousand Oaks Community Development Department",
+   "funding_type": "grant",
+   "typical_award_size": "Annual CDBG entitlement from HUD; current dollar figure not shown on the page opened. The City's CDBG Action Plan has been included in the Ventura County HOME Consortium Action Plan since 2020.",
+   "per_unit_cap": null,
+   "affordability_requirement": "CDBG low and moderate income national objective (80% AMI).",
+   "eligible_project_types": [
+    "acquisition-rehab",
+    "preservation"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "2027-28 CDBG applications and comments accepted November 2, 2026 through January 13, 2027 at 5:00 p.m.; needs assessment hearing November 2, 2026.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Mostly public services and rehabilitation; the County Action Plan states Thousand Oaks' priority is preserving existing affordable units through rehab. HOME and PLHA for Thousand Oaks are administered by the County (see County CDBG/HOME and PLHA records), so new construction gap money comes from the County, not the City. CDBG triggers Davis-Bacon at 8+ units.",
+   "source_url": "https://toaks.gov/cdbg",
+   "record_id": "c3e0077f15",
+   "cycle_notes": "applications Nov 2 to Jan 13",
+   "eligible_project_detail": [
+    "acquisition-rehab",
+    "preservation"
+   ],
+   "next_deadline_date": "2027-01-13",
+   "deadline_check": "future_date",
+   "link_status": "ok",
+   "last_audited": "2026-11-09",
+   "audit_note": "toaks.gov/cdbg returns 403 to WebFetch and curl, Wayback has no 2026 snapshot, and no alternate official host was found; a search snippet agrees with the November 2, 2026 to January 13, 2027 window but cannot support verification.",
+   "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C))."
+  }
+ },
+ {
+  "record_id": "2533f21a4a",
+  "audit_reason": "no_open_round",
   "county_tag": "regional",
   "record": {
    "level": "private",
-   "jurisdiction": "Nine-county San Francisco Bay Area",
+   "jurisdiction": "FHLBank San Francisco district (California, Arizona, Nevada)",
    "date_researched": "2026-11-08",
    "research_pass": "4_private",
    "county_tag": "regional",
    "confidence": "verified",
-   "program_name": "Ready to Build technical assistance program for nonprofit affordable housing developers, Community Vision",
-   "administering_agency": "Community Vision; Leslie Palaroan, Senior Program Manager, lpalaroan@communityvisionca.org",
-   "funding_type": "other",
-   "typical_award_size": "Intensive one-on-one technical assistance (feasibility, pro forma and capital stacking, development roadmap, partner matchmaking, asset management training) for nonprofits with a project positioned to reach site acquisition, construction start or completion by December 1, 2028. No direct capital.",
-   "per_unit_cap": null,
-   "affordability_requirement": "Housing affordable to households at or below 120% AMI with an identified site; preference for site control.",
+   "program_name": "FHLBank San Francisco Affordable Housing Program (AHP) General Fund competitive grants",
+   "administering_agency": "Federal Home Loan Bank of San Francisco (member-sponsored applications; the project sponsor applies through an FHLBank member bank, credit union, insurer or CDFI)",
+   "funding_type": "grant",
+   "typical_award_size": "2026 competition: $60.1 million in General Fund grants awarded June 22, 2026 to 39 projects (2,676 units) in California and Arizona from 125 applications; 2026 awards total $66.3 million including the Nevada Targeted Fund, up nearly one-third from 2025. Per the 2026 Implementation Plan, maximum request is the lesser of $2,000,000 or 50% of total project costs, and no more than $65,000 per income-restricted rental unit (scored on a declining scale from $30,000 to $65,000). Four years from award to complete construction and draw funds. Since 1990, $1.48 billion awarded for nearly 160,000 homes.",
+   "per_unit_cap": "$65,000 per income-restricted rental unit and $2,000,000 per project (lesser of $2,000,000 or 50% of total project costs)",
+   "affordability_requirement": "Rental projects must reserve at least 20% of units for households at or below 50% AMI with a 15-year retention period; owner-occupied projects serve households at or below 80% AMI (5-year retention).",
    "eligible_project_types": [
     "new construction",
     "acquisition-rehab",
-    "predevelopment"
+    "preservation",
+    "supportive housing",
+    "mixed-income",
+    "senior housing"
    ],
    "application_cycle": "annual NOFA",
-   "next_deadline": "Applications due November 13, 2026 at 5pm (rolling if needed); selections first week of December 2026.",
+   "next_deadline": "No open round as of November 8, 2026. 2026 General Fund awards announced June 22, 2026; FHLBank San Francisco has not posted 2027 competition dates.",
    "prevailing_wage_trigger": "false",
-   "layering_notes": "Open to nonprofits in the nine Bay Area counties (Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, Sonoma), including emerging developers, CLTs, faith-based entities, tribal organizations and service providers. Pairs with LISC Faith and Housing and with Community Vision or Housing Trust predevelopment loans.",
-   "source_url": "https://communityvisionca.org/advising/ready-to-build/",
-   "record_id": "4c38ec9433",
-   "cycle_notes": "",
+   "layering_notes": "A grant that flows through a member institution, so line up a member bank or CDFI sponsor (Housing Trust Silicon Valley, Community Vision and Clearinghouse CDFI are members that sponsor awards) early. Scoring favors homelessness and special needs set-asides, ELI units, lower subsidy per unit and donated or discounted property; 2026 awards included $27.9 million for 19 supportive housing developments and more than $20 million for 12 senior developments. Loan pools and revolving funds may not apply to the General Fund. AHP funds are private bank-system money and do not by themselves trigger state prevailing wage, though federal AHP regulations apply. Grants are typically sized at $30,000 to $65,000 per unit and used as gap equity alongside LIHTC and state soft debt.",
+   "source_url": "https://www.fhlbsf.com/products/community-programs-grants/ahp",
+   "record_id": "2533f21a4a",
+   "cycle_notes": "Annual General Fund competition under the yearly AHP Implementation Plan (2026 plan effective January 1, 2026). 2026 awards announced June 22, 2026. The AHP and Apply pages invite unfunded applicants to reapply in the 2027 competition but give no application window; the 2026 Implementation Plan sets no round dates. Check for the 2027 Implementation Plan and window, which on past cycles would fall in the first half of the year (not stated by the Bank).",
    "eligible_project_detail": [
-    "predevelopment technical assistance",
     "new construction",
     "acquisition-rehab",
-    "community land trust projects"
+    "preservation",
+    "supportive housing",
+    "senior housing",
+    "mixed-income"
    ],
-   "next_deadline_date": "2026-11-13",
-   "deadline_check": "future_date",
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
    "link_status": "ok",
-   "audit_note": "funding_type kept as other: Ready to Build provides fully funded technical assistance only, with no loan, grant or other deployable capital, so no money-to-project enum value fits.",
-   "last_audited": "2026-11-10",
-   "prevailing_wage_basis": "Labor Code 1720(a)(1) covers only construction work paid for in whole or in part out of public funds (https://california.public.law/codes/labor_code_section_1720). Ready to Build provides technical assistance only and no direct capital (https://communityvisionca.org/advising/ready-to-build/), so it funds no construction and does not trigger prevailing wage."
+   "audit_note": "Tier 2 deadline audit 2026-11-08: no 2027 round dates posted. 2026 Implementation Plan confirms $2,000,000 or 50% of total project cost cap, $65,000 per rental unit cap and 20% at 50% AMI.",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "Labor Code 1720(b) public funds are money or equivalents provided by the state or a political subdivision (https://california.public.law/codes/labor_code_section_1720). AHP grants are paid from the earnings of the Federal Home Loan Bank of San Francisco, a member-owned cooperative, under 12 U.S.C. 1430(j) (https://www.law.cornell.edu/uscode/text/12/1430), which contains no prevailing wage or Davis-Bacon term, and the AHP page states none (https://www.fhlbsf.com/products/community-programs-grants/ahp). AHP alone therefore does not trigger state prevailing wage; other public sources in the deal are tested separately."
+  }
+ },
+ {
+  "record_id": "8c4888a6a7",
+  "audit_reason": "no_open_round",
+  "county_tag": "regional",
+  "record": {
+   "level": "private",
+   "jurisdiction": "Greater San Francisco Bay Area (13 counties)",
+   "date_researched": "2026-11-08",
+   "research_pass": "4_private",
+   "county_tag": "regional",
+   "confidence": "verified",
+   "program_name": "Apple Affordable Housing Fund (Housing Trust Silicon Valley), annual Request for Information",
+   "administering_agency": "Housing Trust Silicon Valley (CDFI; California Finance Lender License 6053356), 75 E. Santa Clara Street Suite 1350, San Jose; lending team Nick Friend (408-703-3837 ext. 223, nick@housingtrustsv.org) and Stephaney Kipple (ext. 244); inquiries applefund@housingtrustsv.org",
+   "funding_type": "loan",
+   "typical_award_size": "RFI Round 7 (September 1 to October 1, 2026): most loans $2 million to $5 million, higher considered; construction/bridge up to 36 months interest only; construction to mini-perm 5, 7 or 10 year terms (20 or 30 year amortization); construction to permanent up to 20 years; interest up to 3% during construction and 2% permanent; combined loan to cost up to 95% with subordinate debt; origination fee greater of 1% or $30,000, $15,000 application fee credited at closing, $10,000 conversion fee, 0.15% annual monitoring fee. Fund is up to $150 million from Apple's 2019 $2.5 billion California housing commitment; 4 to 5 projects selected per round.",
+   "per_unit_cap": null,
+   "affordability_requirement": "Deed-restricted affordable housing, incomes from extremely low up to 120% AMI; must add net new affordable units; if using LIHTC, must apply to CDLAC or TCAC in 2026 or 2027.",
+   "eligible_project_types": [
+    "new construction",
+    "mixed-income"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. Round 7 RFI closed October 1, 2026; Housing Trust has not announced Round 8.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "Eligible counties: Alameda, Contra Costa, Marin, Monterey, Napa, San Benito, San Francisco, San Joaquin, San Mateo, Santa Clara, Santa Cruz, Solano and Sonoma. Readiness is the key screen: construction must start by December 31, 2027 and awards are not held past that date. Two proposals per developer. Designed to fill gaps for shovel-ready deals waiting on state awards; repayment from permanent financing including AHSC or Infill Infrastructure Grant proceeds is expected. Full recourse and completion guaranty during construction; first or second deed of trust, subordinate only to a bank construction or permanent lender.",
+   "source_url": "https://housingtrustsv.org/programs/developer-funding/applefund/",
+   "record_id": "8c4888a6a7",
+   "cycle_notes": "Annual Request for Information. Round 7 (2026): RFI released September 1, 2026, information session September 15, 2026, questions due September 16, 2026, final FAQs September 23, 2026, submissions due October 1, 2026 at 5pm PDT; move to underwriting estimated December 2026, credit committee notifications rolling. Page shows Round 7 as closed and gives no Round 8 date; prior rounds opened each September, so a fall 2027 round is likely but not announced. Projects must be shovel ready by December 31, 2027.",
+   "eligible_project_detail": [
+    "new construction",
+    "construction and bridge loans",
+    "construction to permanent loans",
+    "mixed-income with long-term affordability restrictions"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "audit_note": "Tier 2 deadline audit 2026-11-08: Round 7 closed October 1, 2026; next round not announced on the agency page. Removed the unsourced 'Round 8 expected about September 2027' from next_deadline and noted it as an inference in cycle_notes.",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "Labor Code 1720(a)(1) covers construction paid for in whole or in part out of public funds, and 1720(b) defines public funds as money, assets, loans or reduced obligations provided by the state or a political subdivision (https://california.public.law/codes/labor_code_section_1720). Housing Trust Silicon Valley, through the Apple Affordable Housing Fund, lends private capital (Apple corporate capital), which is not state or political subdivision money, and the program page (https://housingtrustsv.org/programs/developer-funding/applefund/) states no prevailing wage term, so the loan does not itself trigger state prevailing wage. Public sources layered in the same deal (city, county, HCD or other public loans) are tested separately under their own rules; if a loan relends state or local public money, that money's rule applies instead."
+  }
+ },
+ {
+  "record_id": "135ca90b14",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Transformative Climate Communities (TCC) Round 6",
+   "administering_agency": "Strategic Growth Council (SGC)",
+   "funding_type": "grant",
+   "typical_award_size": "Round 6 NOFA: about $98.4M from Prop 4 (2024 Climate Bond): about $82.5M for three Implementation Grants up to $27.5M each, about $15M for three Project Development Grants up to $5M each, about $900,000 for three Planning Grants up to $300,000 each. Implementation grants fund place-based plans in disadvantaged communities that can include affordable housing capital as one component.",
+   "per_unit_cap": null,
+   "affordability_requirement": "Housing components must be affordable per TCC guidelines; project must sit within a TCC-eligible disadvantaged community boundary.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. Round 6 applications closed; no later round announced.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Community-led collaborative applications (lead applicant typically a city or county) rather than developer-driven. Past awards included Stockton and Sacramento area communities, so San Joaquin and Sacramento sites may qualify. Housing funds within TCC follow AHSC-like terms; state grant funds are generally public funds for prevailing wage, verify in Round 6 guidelines.",
+   "source_url": "https://sgc.ca.gov/grant-programs/tcc/",
+   "record_id": "135ca90b14",
+   "cycle_notes": "Round 6: guidelines approved April 29, 2026; NOFA and applications opened May 29, 2026; implementation pre-proposals due June 30, 2026; full applications due September 30, 2026; review winter 2026-27; Council adoption of awards expected spring 2027.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "TCC Round 6 NOFA Section 8: program funds are subject to State prevailing wage law (Labor Code 1720 et seq.) and require prevailing wages unless the project meets a Labor Code 1720(c) exception as determined by DIR. https://sgc.ca.gov/wp-content/uploads/Notice-of-Funding-Availability-Transformative-Climate-Communities-Program-FY-2025-2026-Funding-Round-6.pdf",
+   "last_audited": "2026-11-08"
+  }
+ },
+ {
+  "record_id": "4485177ae3",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Qualified Residential Rental Project (QRRP) Tax-Exempt Private Activity Bond Allocation",
+   "administering_agency": "California Debt Limit Allocation Committee (CDLAC), State Treasurer's Office",
+   "funding_type": "bond",
+   "typical_award_size": "2026 state ceiling $5.31B, QRRP share $4.77B (plus $56M carryforward). Non-geographic pools $3.0B: Acquisition and Rehabilitation $1.0B, BIPOC $130M, Rural new construction $130M, Homeless set-aside $650M, ELI/VLI set-aside $780M, State-funded Mixed Income $310M. New construction geographic apportionments $1.75B: Bay Area Region 21%, Northern Region 9%, Inland Region 16%, Coastal 21%, City of LA 17%, Balance of LA 16%. Supplemental pool $79.7M. Application fee $1,500; performance deposit 0.5% of allocation up to $100,000; allocation fee 0.035% of bond amount.",
+   "per_unit_cap": "None; bond sizing driven by CDLAC scoring and tiebreaker (public benefit per dollar of bonds plus state credits).",
+   "affordability_requirement": "Federal minimum 20% at 50% AMI or 40% at 60% AMI (with 10% at 50% AMI under CalHFA issuance). ELI/VLI set-aside requires average 50% AMI or below plus an HCD or similar award. Mixed Income set-aside for projects with 50% or fewer restricted units or in CalHFA MIP. 55-year CDLAC regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. 2027 round schedule not yet posted; CDLAC ran three QRRP rounds in 2026 (February, May, September).",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "Prerequisite for 4% federal credits and enhanced state credits; applications are joint with CTCAC through the CDLAC online portal. Readiness points require construction start within 180, 201 or 222 days of allocation and committed soft financing at application, so HCD, AHSC, MIP and local awards must be in hand first. Bonds generally sized to at least 25% of aggregate basis plus land (federal threshold after H.R. 1; prior 50% test). CalHFA recycled bonds and 501(c)(3) bonds do not use volume cap. Conduit bond financing alone is generally not treated as public funds for state prevailing wage, but confirm with counsel; most paired state soft funds do trigger it. Issuers in target counties include CalHFA, CSCDA, CMFA, and local housing authorities.",
+   "source_url": "https://www.treasurer.ca.gov/cdlac/qrrp",
+   "record_id": "4485177ae3",
+   "cycle_notes": "2026 rounds: Round 1 due February 3, 2026; Round 2 due May 19, 2026; Round 3 due September 8, 2026, with the Round 3 allocation meeting on December 9, 2026. Proposed regulations for the next cycle, posted for the December 9, 2026 hearing, replace the BIPOC pool with an Emerging Developer pool and add an HDFC pool.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "CDLAC Regulations adopted December 10, 2025, Section 5106 ranking tiebreaker: the bond allocation does not itself impose prevailing wage; the cost-adjusted tiebreaker reduces the request by 15% only for projects paid in part out of public funds and subject to a separate legal prevailing wage requirement (plus 3% for a project labor agreement or apprenticeship and health care commitment). Wage obligations come from other layered public funds. https://www.treasurer.ca.gov/sites/default/files/2026-03/approved.pdf",
+   "audit_note": "prevailing_wage_trigger false means the CDLAC allocation alone does not trigger state prevailing wage; layered HCD or local funds usually do.",
+   "last_audited": "2026-11-08"
+  }
+ },
+ {
+  "record_id": "49093ad37a",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Infill Infrastructure Grant Program (IIG-2007 and IIG-2019)",
+   "administering_agency": "California Department of Housing and Community Development (HCD) / HDFC",
+   "funding_type": "grant",
+   "typical_award_size": "2025 Super NOFA Round 3: $20M. Qualifying Infill Project grants minimum $1M urban ($500,000 rural), maximum $10M per project under that NOFA. Grant sized by unit count, bedroom mix, affordability and density (net density multiplier up to 1.52 at 105+ units per acre).",
+   "per_unit_cap": "Per QIP unit table (Round 3): 60% AMI rental $41,000 (0-bdrm) to $71,100 (4-bdrm); 50% AMI $47,400 to $79,000; 30% AMI $55,300 to $90,000; unrestricted units $4,700 to $23,700.",
+   "affordability_requirement": "Infill projects with affordable units; higher grants for deeper affordability. 55-year affordability covenant recorded against the site.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. Next IIG round not announced.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Funds capital improvement projects (infrastructure, factory-built housing components, adaptive reuse) tied to a specific residential or mixed-use infill development, not vertical construction. Stacks on top of MHP or AHSC in the same Super NOFA application and reduces the basis the tax credits must cover. Catalytic Qualifying Infill Area solicitations (for local governments) are closed. Grant is public funds for prevailing wage purposes.",
+   "source_url": "https://www.hcd.ca.gov/funding/iig",
+   "record_id": "49093ad37a",
+   "cycle_notes": "Last IIG funding: 2025 Super NOFA Round 3 ($20M; released February 13, 2025, due April 15, 2025). The 2026 MHP Gap Funding NOFA (due June 5, 2026) offered MHP funds only; projects with a prior IIG award could apply for MHP gap funds.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "IIG Standard Agreement Exhibit D (2025 MFSN Round 3) item 30 (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/25-mfsn-rd-3-iig-bp-exhibit-d-final.pdf): the Capital Improvement Project is considered a public work paid for in whole or in part out of public funds and is subject to the State Prevailing Wage Law; IIG funding does not by itself make the Rental Housing Development subject, and IIG does not require Davis-Bacon. 2025 IIG Guidelines Section 300(c) (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/2025-mfsn-iig-guidelines.pdf) require a prevailing wage certification before disbursement. Condition: applies to the IIG-funded infrastructure; the housing is covered only if its own funding triggers the law."
+  }
+ },
+ {
+  "record_id": "4cdfecda64",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Affordable Housing and Sustainable Communities (AHSC)",
+   "administering_agency": "Strategic Growth Council (SGC) with HCD implementing",
+   "funding_type": "loan",
+   "typical_award_size": "Round 10 NOFA (March 4, 2026): approximately $750M (20% of Cap-and-Invest auction proceeds through 2030). Per project $10M minimum, $50M maximum; AHD loans plus HRI grants must be at least 50% of the request and no more than $35M; STI/PGM grants up to $15M; $100M per recipient per round.",
+   "per_unit_cap": "Rental AHD loans: $250,000 base per assisted unit (inclusive of prior HCD loans). HRI grants $35,000 per residential unit or $50,000 per restricted unit.",
+   "affordability_requirement": "At least 20% of AHD units affordable; rental AHDs must average 60% AMI or below across restricted units; 55-year covenant. Density minimums (TOD 30 units/acre or FAR 2.0; ICP lower; RIPA lowest). Three project area types: Transit Oriented Development, Integrated Connectivity Project, Rural Innovation Project Area.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. Round 11 timeline not posted; Round 10 followed draft guidelines in December, NOFA in March and applications due in May.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Joint application by the developer and a public agency (city, county or transit agency) covering housing (AHD loan), housing-related infrastructure, sustainable transportation infrastructure and programs. AHD loan terms follow MHP (55-year, 3% simple, residual receipts). Guidelines state AHSC funds are public funding subject to the State Prevailing Wage Law. Concurrent 4% AHSC and 9% CTCAC applications prohibited; one switch between 4% and 9% allowed. An AHSC award qualifies the project for the CDLAC ELI/VLI set-aside. Commonly stacked: 4% credits + CDLAC bonds + AHSC + MIP or MHP + local funds. Also stacks with IIG (both infrastructure), but HCD stacking limits apply across AHD and HRI funds. West Sacramento and Sacramento projects have been frequent winners.",
+   "source_url": "https://sgc.ca.gov/grant-programs/ahsc/",
+   "record_id": "4cdfecda64",
+   "cycle_notes": "Round 10: draft guidelines December 19, 2025; final guidelines adopted February 25, 2026; NOFA March 4, 2026 (about $750M); applications due May 4, 2026; awards scheduled for the December 16, 2026 Council meeting.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "prevailing_wage_basis": "AHSC Round 10 Final Guidelines (adopted February 25, 2026), page 30: an AHSC grant or loan is considered public funding under State Prevailing Wage Law (Labor Code 1720 to 1785) for the Capital Project, except where it would not otherwise make the project subject; federal Davis-Bacon is not required by AHSC. https://sgc.ca.gov/wp-content/uploads/06b_Attachment-A_2026.02.13_R10-AHSC_Final-Guidelines_V4_Updated-and-FINAL.pdf",
+   "last_audited": "2026-11-08"
+  }
+ },
+ {
+  "record_id": "55662b05e1",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Multifamily Finance Super NOFA (MFSN) umbrella",
+   "administering_agency": "California Department of Housing and Community Development (HCD) / Housing Development and Finance Committee (HDFC)",
+   "funding_type": "loan",
+   "typical_award_size": "Round 3 (Feb 13, 2025): $382M (MHP $230M, Joe Serna $120M, IIG $20M, VHHP $12M), applications due April 15, 2025; a separate $96M Disaster Impacted Areas NOFA and a Tribal MFSN. Round 4 (2026 MHP Gap Funding NOFA): $240M for construction-ready projects with an existing HCD award that lack bonds/4% credits, due June 5, 2026.",
+   "per_unit_cap": "Program-specific: $250,000 base per unit (MHP, SHMHP, TOD), $300,000 (VHHP, Joe Serna), IIG grant table by bedroom and AMI.",
+   "affordability_requirement": "At or below 60% AMI for assisted units (80% AMI for Joe Serna). 55-year regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. Round 5 or a unified multifamily NOFA has not been announced.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "One application for MHP, IIG, VHHP, Joe Serna (and SHMHP/TOD when funded). Universal scoring: lowest income levels, state policy priorities, experience, readiness, infill/amenities, cost containment, tiebreaker on public leverage. Awards sized to fill the gap after tax credit equity and permanent debt. Projects then compete at CDLAC/CTCAC; an HCD award unlocks CDLAC ELI/VLI set-aside eligibility. Emerging developer joint applications get a $25,000 per unit bonus. Gap NOFA excluded projects that already closed construction financing.",
+   "source_url": "https://www.hcd.ca.gov/funding/supernofa",
+   "record_id": "55662b05e1",
+   "cycle_notes": "Most recent HCD multifamily round: 2026 MHP Gap Funding NOFA (Super NOFA Round 4), released April 20, 2026 and amended May 4 and June 1, 2026; about $240M of MHP funds, awards $3M to $15M, HCD funds capped at 60% of total development cost; limited to projects with at least one prior HCD award that lack a bond and 4% credit award and have not closed construction financing; applications due June 5, 2026; award list posted August 21, 2026. Prior full round: 2025 Super NOFA Round 3 (released February 13, 2025, due April 15, 2025). The HCD NOFA calendar page is dated 2024-25 and lists nothing newer. A separate Tribal MFSN had its own deadline.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "The Round 3 Super NOFA (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/2025-mfsn-round-3-nofa.pdf) has no wage text of its own, but each component program requires it: MHP Guidelines Section 7316(e) (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/2025-mhp-guidelines.pdf), Serna Guidelines Section 305(e) (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/2025-fwhg-guidelines.pdf) and VHHP Guidelines Section 305(e) (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/VHHP-Guidelines-AB-434-posting-2.pdf) require the construction contract to require state prevailing wage with a certification before loan closing; IIG Standard Agreement Exhibit D item 30 deems the IIG Capital Improvement Project a public work (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/25-mfsn-rd-3-iig-bp-exhibit-d-final.pdf). Labor Code 1720(c)(5) applies its private residential exemptions only \"unless otherwise required by a public funding program\" (https://california.public.law/codes/labor_code_section_1720), so this program requirement governs."
+  }
+ },
+ {
+  "record_id": "56d0aaed76",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Veterans Housing and Homelessness Prevention Program (VHHP)",
+   "administering_agency": "California Department of Housing and Community Development (HCD) with CalVet / HDFC",
+   "funding_type": "loan",
+   "typical_award_size": "Prop 41 (2014) authorized $600M; 2025 Super NOFA Round 3 offered only $12M, indicating the bond authority is nearly exhausted. Loan terms match MHP (55-year, 3% simple, 0.42% payments).",
+   "per_unit_cap": "$300,000 base per assisted unit (plus $25,000 bonuses available under Super NOFA).",
+   "affordability_requirement": "Assisted units at or below 60% AMI for veterans and their families; at least 50% of funds must serve extremely low-income veteran households, and 60% of those ELI units must be supportive housing.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. VHHP is offered through the Super NOFA when funds remain; no new round announced.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Applied for inside the Super NOFA with MHP. Pairs with HUD-VASH vouchers and Homekey+ veteran units; CTCAC counts VHHP capital toward the nonprofit set-aside homeless priority. Veteran definition includes other-than-honorable discharges. Little money left; Homekey+ ($1.03B for veteran PSH) is now the larger state veteran capital source.",
+   "source_url": "https://www.hcd.ca.gov/funding/vhhp",
+   "record_id": "56d0aaed76",
+   "cycle_notes": "Last VHHP funding: 2025 Super NOFA Round 3 ($12M; due April 15, 2025). AB 639 restructured $600M of Prop 41 bond authority; remaining authority not stated on the HCD page. Contact HCDVets@hcd.ca.gov.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "VHHP Final Guidelines adopted under AB 434 (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/VHHP-Guidelines-AB-434-posting-2.pdf) Section 305(e): the Sponsor shall ensure the construction contract requires compliance with state prevailing wage law and must certify before VHHP loan closing that prevailing wages have been or will be paid; Section 217(c) states all VHHP funds are public funds within Labor Code 1720. Applies to every VHHP-funded project. Labor Code 1720(c)(5) applies its private residential exemptions only \"unless otherwise required by a public funding program\" (https://california.public.law/codes/labor_code_section_1720), so this program requirement governs."
+  }
+ },
+ {
+  "record_id": "5b634b4d76",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Multifamily Housing Program (MHP)",
+   "administering_agency": "California Department of Housing and Community Development (HCD); transferring to Housing Development and Finance Committee (HDFC) under the California Housing and Homelessness Agency effective July 1, 2026",
+   "funding_type": "loan",
+   "typical_award_size": "2025 Super NOFA Round 3: $230M MHP of $382M total. 2026 MHP Gap Funding NOFA: $240M, awards $3M to $15M per project, HCD funds capped at 60% of total development cost. Super NOFA per-project cap $50M across MFSN loans, COSR and services reserves; $80M per sponsor per round. Prop 1 (2018) authorized $1.5B for MHP.",
+   "per_unit_cap": "Base $250,000 per restricted unit (plus $25,000 for emerging developer joint ventures or High/Highest Resource areas; plus $25,000 per Medi-Cal supportive services unit and $100,000 per project for services space). Gap NOFA scored requests up to $250,000 per unit.",
+   "affordability_requirement": "Restricted units at or below 60% AMI; scoring rewards deeper targeting (30 points for lowest incomes). 55-year regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. HCD has not announced the next MHP NOFA.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "Core state gap loan: 55-year, 3% simple interest, 0.42% annual payment for 30 years, permanent financing only (construction must not have started at application). Delivered through the Multifamily Finance Super NOFA alongside IIG, VHHP and Joe Serna under AB 434. Pairs with 9% or 4% credits; an MHP award qualifies a project for CDLAC's ELI/VLI set-aside and CTCAC's nonprofit homeless priority. HCD stacking of multiple HCD sources on the same unit allowed within per-unit limits (Admin Notice 21-06). Gap NOFA awardees must apply in the next CDLAC round. HCD loans are public funds; state prevailing wage applies unless a Labor Code 1720(c) exemption fits. MHP can fund capitalized operating subsidy reserves (max $10M per project) and supportive services reserves as grants.",
+   "source_url": "https://www.hcd.ca.gov/funding/mhp",
+   "record_id": "5b634b4d76",
+   "cycle_notes": "Most recent HCD multifamily round: 2026 MHP Gap Funding NOFA (Super NOFA Round 4), released April 20, 2026 and amended May 4 and June 1, 2026; about $240M of MHP funds, awards $3M to $15M, HCD funds capped at 60% of total development cost; limited to projects with at least one prior HCD award that lack a bond and 4% credit award and have not closed construction financing; applications due June 5, 2026; award list posted August 21, 2026. Prior full round: 2025 Super NOFA Round 3 (released February 13, 2025, due April 15, 2025). The HCD NOFA calendar page is dated 2024-25 and lists nothing newer.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "2025 MHP Final Guidelines (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/2025-mhp-guidelines.pdf) Section 7316(e): the Sponsor shall ensure the construction contract requires compliance with state prevailing wage law (Labor Code 1720 et seq.) and must certify before Program loan closing that prevailing wages have been or will be paid; Section 7314(e) adds a pre-disbursement prevailing wage certification. Applies to every MHP-funded project, no unit threshold. Labor Code 1720(c)(5) applies its private residential exemptions only \"unless otherwise required by a public funding program\" (https://california.public.law/codes/labor_code_section_1720), so this program requirement governs."
+  }
+ },
+ {
+  "record_id": "5b8681f9c7",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Federal 9% Low-Income Housing Tax Credit (Competitive)",
+   "administering_agency": "California Tax Credit Allocation Committee (CTCAC), State Treasurer's Office",
+   "funding_type": "tax credit",
+   "typical_award_size": "2026 federal ceiling $136.4M annual credit statewide ($3.416 per capita). Per-project cap $2.8M annual federal credit (Reg. 10325(f)(9)(C)). Set-asides: Nonprofit 10%, Rural 20% (incl. 14% RHS/HOME/CDBG-DR and 10% Native American apportionments within rural), At-Risk 5%, Special Needs 4%. Geographic apportionments for target counties: Capital Region (El Dorado, Placer, Sacramento, Sutter, Yuba, Yolo) 5.7%; East Bay (Alameda, Contra Costa) 7.4%; South and West Bay (San Mateo, Santa Clara) 6.0%; Northern Region (Butte, Marin, Napa, Shasta, Solano, Sonoma) 4.4%; Central Valley (incl. San Joaquin) 8.6%.",
+   "per_unit_cap": "No fixed per-unit cap; credit limited by threshold basis limits (updated Jan 2026) and $2.8M annual federal credit per project. Developer fee cap $2.5M generally.",
+   "affordability_requirement": "Minimum federal 20% at 50% AMI or 40% at 60% AMI (or average income test); competitive scoring effectively requires deep targeting. 55-year CTCAC regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. CTCAC has not posted a 2027 application schedule. 9% rounds have run in spring and summer in recent years.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "Mutually exclusive with 4% credits and CDLAC bonds on the same building; a project may not hold concurrent 9% and 4% AHSC applications. Commonly stacked with HCD MHP, AHSC, VHHP, Serna, local HOME/CDBG, county and city soft loans, and the welfare property tax exemption. CTCAC awards state credits alongside 9% federal credits via geographic apportionments (state credits adjusted at 80%). Nonprofit set-aside prioritizes homeless-assistance projects with at least $500K or $10K/unit of MHP, VHHP, Homekey, NPLH, HHC or MHSA capital. Prevailing wage not required by CTCAC itself, but Reg. 10327 grants a 20% threshold basis limit increase for prevailing-wage projects and 5% more for a PLA or skilled-and-trained workforce. Tiebreaker favors high public leverage, so local soft money matters. Max four awards per applicant per round. Proposed 2027 changes (Dec 9, 2026 adoption) would let small regions access the full annual apportionment in round 1 and cap state credit requests at $150,000 per tax credit unit.",
+   "source_url": "https://www.treasurer.ca.gov/ctcac/2026/application",
+   "record_id": "5b8681f9c7",
+   "cycle_notes": "Two 9% rounds per year. 2026 rounds closed: Round 1 due April 7, 2026 and Round 2 due July 21, 2026 (CTCAC 2026 application page). CTCAC 2026 meeting schedule lists a December 9, 2026 meeting; 2027 round dates not yet posted.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "State Building and Construction Trades Council v. Duncan (2008) 162 Cal.App.4th 289, affirming DIR PW 2005-034(A) Woodhaven Manor (https://www.dir.ca.gov/OPRL/coverage/year2006/2005-034(A).pdf), held that allocating low-income housing tax credits is not a payment of public funds under Labor Code 1720(b); DIR PW 2006-001 Horizons at Indio (https://www.dir.ca.gov/OPRL/coverage/year2007/2006-001.pdf) applies this to federal LIHTCs: a tax credit involves no expenditure of public money and is not a 1720(b)(1) payment or a 1720(b)(4) reduced obligation. CTCAC does not itself impose prevailing wage (https://www.treasurer.ca.gov/ctcac/tax). Other public sources in the deal (HCD, local loans) are tested separately."
+  }
+ },
+ {
+  "record_id": "78496bacd8",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "State Low-Income Housing Tax Credit (Base Program, R&TC Sec. (g)(1)(A))",
+   "administering_agency": "California Tax Credit Allocation Committee (CTCAC)",
+   "funding_type": "tax credit",
+   "typical_award_size": "2026 state credit ceiling $129.6M ($70M statutory base plus CPI adjustment), of which $67.3M available in 2026 after prior-year advance allocations. 15% ($10.1M) set aside for 4% acquisition/rehab projects; balance awarded with 9% credits through geographic apportionments. State credit is taken over 4 years (30% of basis for new construction: 9%/9%/9%/3%; 13% for acq/rehab basis). Separate $500K annual Farmworker credit.",
+   "per_unit_cap": "Proposed 2027 regulation caps state credit requests at $150,000 per tax credit unit (currently $200,000); farmworker projects exempt.",
+   "affordability_requirement": "Same as paired federal credit; state credit available only to projects receiving or concurrently receiving federal LIHTC. 55-year regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. CTCAC has not posted a 2027 application schedule. State credits are awarded in the 9% and 4% rounds.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "Paired with 9% credits automatically in geographic apportionments (CTCAC may exchange state credits for federal credits if state credits run short; proposed 2027 rule keeps at least 50% of the state request). 4% acq/rehab projects can request state credits only from the 15% set-aside and must meet criteria (A)-(D): building at least 15 years old, serving very low or extremely low income averaging 45% AMI or RHS 514/521 financed, insufficient credits due to low appraised value, substantial rehab. State credits may be certificated (sold) by nonprofit applicants at no less than $0.80 per dollar. Does not count as public funds for prevailing wage.",
+   "source_url": "https://www.treasurer.ca.gov/ctcac/tax",
+   "record_id": "78496bacd8",
+   "cycle_notes": "Awarded with 9% credits (geographic apportionments) and from the 15% set-aside for 4% acquisition/rehab projects, per the CTCAC tax credit page. 2026 9% rounds closed April 7, 2026 and July 21, 2026; 4% rounds closed February 3, May 19 and September 8, 2026. 2027 schedule not posted.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "State Building and Construction Trades Council v. Duncan (2008) 162 Cal.App.4th 289, affirming DIR PW 2005-034(A) Woodhaven Manor (https://www.dir.ca.gov/OPRL/coverage/year2006/2005-034(A).pdf), held that the provision of state low-income housing tax credits to a developer is not a payment of public funds under Labor Code 1720(b), as DIR restates in PW 2011-035 (https://www.dir.ca.gov/OPRL/coverage/year2012/2011-035.pdf) and PW 2006-001 (https://www.dir.ca.gov/OPRL/coverage/year2007/2006-001.pdf). The base state credit is such a credit (https://www.treasurer.ca.gov/ctcac/tax). Other public sources in the deal are tested separately."
+  }
+ },
+ {
+  "record_id": "7da2b751fe",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Joe Serna, Jr. Farmworker Housing Grant Program (FWHG)",
+   "administering_agency": "California Department of Housing and Community Development (HCD) / HDFC",
+   "funding_type": "loan",
+   "typical_award_size": "2025 Super NOFA Round 3: $120M. Multifamily rental: deferred-payment loans or forgivable-loan grants, including construction financing; loan terms follow MHP.",
+   "per_unit_cap": "$300,000 base per assisted unit.",
+   "affordability_requirement": "Households deriving 50% or more of income from agricultural employment; units at or below 80% AMI (units above 60% AMI funded at 60% AMI limits). 55-year restrictions.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. Next multifamily Joe Serna round not announced.",
+   "prevailing_wage_trigger": "true",
+   "layering_notes": "May be combined with federal and state farmworker tax credits and USDA 514/516. Proposed CTCAC 2027 rules would route the $25M enhanced farmworker state credits through Serna awards beginning 2028. Relevant for Napa, Sonoma, Yolo, Solano and San Joaquin projects. Only HCD program allowing construction-period financing.",
+   "source_url": "https://www.hcd.ca.gov/funding/fwhg",
+   "record_id": "7da2b751fe",
+   "cycle_notes": "Last multifamily funding: 2025 Super NOFA Round 3 ($120M; due April 15, 2025). Homeownership component is offered through the Homeownership Super NOFA.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "2025 Serna (FWHG) Multifamily Guidelines (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/supernofa/2025-fwhg-guidelines.pdf) Section 305(e): the Sponsor shall ensure the construction contract requires compliance with state prevailing wage law and must certify before Program loan closing that prevailing wages have been or will be paid; Section 303(e) adds a pre-disbursement certification covering tribal, federal and state wage law. Applies to multifamily rental projects funded by Serna. Labor Code 1720(c)(5) applies its private residential exemptions only \"unless otherwise required by a public funding program\" (https://california.public.law/codes/labor_code_section_1720), so this program requirement governs."
+  }
+ },
+ {
+  "record_id": "98bceafe96",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "State Farmworker Housing Tax Credit",
+   "administering_agency": "California Tax Credit Allocation Committee (CTCAC)",
+   "funding_type": "tax credit",
+   "typical_award_size": "$500,000 in new state credits annually (plus carryforward; $1.0M available and fully awarded in 2026). Separate $25M annual enhanced state credit set-aside for 4% farmworker new construction. Basis multiplier up to 75% for farmworker projects.",
+   "per_unit_cap": null,
+   "affordability_requirement": "Farmworker housing meeting CTCAC definition; paired with federal credits.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. CTCAC has not posted a 2027 application schedule. Farmworker credits are awarded in the regular CTCAC rounds.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "Relevant to agricultural counties in scope (Napa, Sonoma, Yolo, San Joaquin, Solano). Commonly paired with HCD Joe Serna Jr. Farmworker Housing Grant and USDA Section 514/516. Exempt from the proposed per-unit state credit cap.",
+   "source_url": "https://www.treasurer.ca.gov/ctcac/tax",
+   "record_id": "98bceafe96",
+   "cycle_notes": "CTCAC tax credit page confirms $500,000 in farmworker state credits annually plus a $25 million enhanced state credit reservation for farmworker housing in 2025 and 2026. Awarded in regular CTCAC rounds; 2026 rounds are closed and the 2027 schedule is not posted.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "State Building and Construction Trades Council v. Duncan (2008) 162 Cal.App.4th 289, affirming DIR PW 2005-034(A) Woodhaven Manor (https://www.dir.ca.gov/OPRL/coverage/year2006/2005-034(A).pdf), held that the provision of state low-income housing tax credits to a developer is not a payment of public funds under Labor Code 1720(b), as DIR restates in PW 2011-035 (https://www.dir.ca.gov/OPRL/coverage/year2012/2011-035.pdf) and PW 2006-001 (https://www.dir.ca.gov/OPRL/coverage/year2007/2006-001.pdf). The farmworker credit is a state low-income housing tax credit allocated by CTCAC (https://www.treasurer.ca.gov/ctcac/tax). Serna or USDA funds in the same deal carry their own rules."
+  }
+ },
+ {
+  "record_id": "a31ffd041a",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Mixed-Income Program (MIP)",
+   "administering_agency": "California Housing Finance Agency (CalHFA); transitioning to Housing Development and Finance Committee (HDFC) under the California Housing and Homelessness Agency",
+   "funding_type": "loan",
+   "typical_award_size": "2026 round: $63M in subsidy loans to 13 developments (1,768 units); funded by 15% of SB 2 Building Homes and Jobs Act revenue. Per project: lesser of $6M, $50,000 per MIP-regulated unit ($60,000 in High or Highest Resource areas), or 50% of the CalHFA permanent loan. Sponsor limited to one award per year; no county may receive more than 25% of annual funds; age-restricted projects capped at 25%.",
+   "per_unit_cap": "$50,000 per MIP-regulated unit; $60,000 in High/Highest Resource areas",
+   "affordability_requirement": "New construction, 4% credits with income averaging; at least 51% LIHTC units. MIP regulatory agreement (55 years): 30% of units at or below 50% AMI (including 10% at or below 30% AMI), 10% of units at 60% to 80% AMI averaging 70%, remaining units at or below 120% AMI; spread between lowest and highest targets at least 40 points; average affordability no more than 60% AMI. Rents at least 10% below market.",
+   "eligible_project_types": [
+    "new construction"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. 2027 MIP term sheet and key dates not yet posted; check the CalHFA Key Program Dates page.",
+   "prevailing_wage_trigger": "unclear",
+   "layering_notes": "Must use CalHFA Conduit Issuer Program for construction bonds and CalHFA Tax-Exempt Permanent Loan (minimum $5M perm loan, 1.15x DSCR). Draws on the $100M enhanced state credit MIP set-aside at CTCAC and the $310M State-funded Mixed Income bond set-aside at CDLAC, so MIP projects compete for bonds outside the geographic pools. Cannot be combined with 9% credits. 3% simple interest, residual receipts (50% of surplus cash), coterminous with perm loan, 1% loan fee. Term sheet is silent on prevailing wage; a 3% subordinate loan may fit the Labor Code 1720(c)(5)(E) below-market-loan exemption if 40% of units are restricted at 80% AMI for 20 years, but confirm with counsel. Governor's reorganization moves MIP into HDFC with HCD programs for a unified application.",
+   "source_url": "https://www.calhfa.ca.gov/multifamily/mixedincome/index.htm",
+   "record_id": "a31ffd041a",
+   "cycle_notes": "2026 round: MIP loan application workbook due March 2, 2026 and due diligence due March 9, 2026, tied to CDLAC Round 2 (application May 19, 2026; allocation meeting August 18, 2026). CalHFA reported May 5, 2026 that preliminary assessments were complete: 13 eligible developments, $63M in subsidy loans.",
+   "eligible_project_detail": [
+    "new construction"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "audit_note": "Prevailing wage left unclear: the 2026 MIP Term Sheet, 2026 Application Guide and program page contain no prevailing wage provision; confirm with CalHFA Multifamily staff.",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. The 2026 MIP Term Sheet (https://www.calhfa.ca.gov/multifamily/mixedincome/forms/termsheet-mixedincome-2026.pdf), the 2026 Application Guide (https://www.calhfa.ca.gov/multifamily/mixedincome/forms/application-guide-mip-2026.pdf) and the program page (https://www.calhfa.ca.gov/multifamily/mixedincome/index.htm) state no prevailing wage or labor rule. The MIP loan is a 3 percent simple interest residual receipts subordinate loan of SB 2 funds, which is public funds under 1720(b) (https://california.public.law/codes/labor_code_section_1720); the MIP regulatory agreement restricts 40 percent of units at or below 80 percent AMI for 55 years, so a below-market MIP loan can fit the 1720(c)(5)(E) exemption that DIR PW 2019-018 applied (https://dir.ca.gov/OPRL/coverage/year2020/2019-018.pdf) where no other public funds in the deal carry their own wage rule."
+  }
+ },
+ {
+  "record_id": "c9d0409f83",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Enhanced State Tax Credits for 4% New Construction (R&TC Sec. (g)(1)(B), $500M program)",
+   "administering_agency": "California Tax Credit Allocation Committee (CTCAC)",
+   "funding_type": "tax credit",
+   "typical_award_size": "$500M in state credits per year (2020 through 2026 budgets), plus carryforward ($515.5M total in 2026). 2026 split: $390.5M general allocation across the three 4% rounds, $25M for farmworker housing, $100M reserved for CalHFA Mixed-Income Program projects (used in Round 2). Basis multiplier 30% of construction-related basis (75% for projects not otherwise eligible for the 130% boost).",
+   "per_unit_cap": "Proposed 2027 cap of $150,000 state credit per tax credit unit.",
+   "affordability_requirement": "New construction paired with 4% federal credits; must receive a CDLAC bond allocation. Ranking follows CDLAC pools and set-asides (Rural, Homeless, ELI/VLI, Mixed-Income, geographic regions).",
+   "eligible_project_types": [
+    "new construction",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. CTCAC has not posted a 2027 application schedule. Enhanced credits are awarded in the joint CDLAC/CTCAC 4% rounds, subject to the 2027-28 state budget.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "This is the main gap filler for 4% new construction deals and is the credit source CalHFA MIP relies on ($100M MIP set-aside, which CTCAC may cut to $200M statutory max or lower by agreement). Not available for acq/rehab or 9% projects. State credits are allocated by CDLAC pool ranking when oversubscribed: Emerging Developer (replacing BIPOC) 15%, Rural 15%, Homeless set-aside 25%, ELI/VLI set-aside 20%, then geographic regions. Beginning 2028, the $25M farmworker credits would pair with HDFC's Joe Serna program under proposed rules.",
+   "source_url": "https://www.treasurer.ca.gov/ctcac/tax",
+   "record_id": "c9d0409f83",
+   "cycle_notes": "Awarded in joint CDLAC/CTCAC 4% rounds. CTCAC tax credit page confirms $500 million in enhanced state credits each year since 2020 for 4% new construction, with $100 million reserved for CalHFA Mixed-Income Program projects and $25 million for farmworker housing in 2025 and 2026. 2026 4% rounds closed February 3, May 19 and September 8, 2026; 2027 schedule not posted.",
+   "eligible_project_detail": [
+    "new construction",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "State Building and Construction Trades Council v. Duncan (2008) 162 Cal.App.4th 289, affirming DIR PW 2005-034(A) Woodhaven Manor (https://www.dir.ca.gov/OPRL/coverage/year2006/2005-034(A).pdf), held that the provision of state low-income housing tax credits to a developer is not a payment of public funds under Labor Code 1720(b), as DIR restates in PW 2011-035 (https://www.dir.ca.gov/OPRL/coverage/year2012/2011-035.pdf) and PW 2006-001 (https://www.dir.ca.gov/OPRL/coverage/year2007/2006-001.pdf). The enhanced $500 million state credits for 4% new construction are state low-income housing tax credits allocated by CTCAC (https://www.treasurer.ca.gov/ctcac/tax). Other public sources in the deal (for example CalHFA MIP or HCD loans) are tested separately."
+  }
+ },
+ {
+  "record_id": "da781cf430",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "National Housing Trust Fund (NHTF), state allocation",
+   "administering_agency": "California Department of Housing and Community Development (HCD)",
+   "funding_type": "loan",
+   "typical_award_size": "Annual HUD formula allocation; HCD estimated FY2024 at about $21.7M (about $19.5M for projects). The combined FY2024-FY2025 Project Solicitation was reduced from $100M to about $39M. Deferred-payment or forgivable loans.",
+   "per_unit_cap": null,
+   "affordability_requirement": "Extremely low-income households (30% AMI); 55-year regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. No FY2025-26 or later solicitation posted.",
+   "prevailing_wage_trigger": "unclear",
+   "layering_notes": "Federal NHTF itself does not carry Davis-Bacon, but the HCD loan is state public funds, so state prevailing wage applies. Pairs with 9% credits for deep ELI targeting; HCD has historically run NHTF through HHC Article I and stand-alone solicitations rather than the Super NOFA.",
+   "source_url": "https://www.hcd.ca.gov/funding/nhtf",
+   "record_id": "da781cf430",
+   "cycle_notes": "Last solicitation: FY2024-FY2025 Project Solicitation published March 6, 2024 and amended June 21, 2024; OTC deadline June 28, 2024, competitive deadline August 29, 2024, Native American Entity deadline October 3, 2024. Award lists posted on the HCD NHTF page.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "link_status": "ok",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. The amended NHTF Guidelines (https://www.hcd.ca.gov/sites/default/files/docs/grants-and-funding/nhtf/amended-nhtf-guidelines.pdf) say NHTF funds may be subject to state prevailing wage and require it unless the project meets a Labor Code 1720(c) exception as determined by DIR; they contain no construction-contract wage mandate like MHP Section 7316(e). NHTF deferred-payment loans can fall under 1720(c)(5)(E) where they are the only public participation (https://california.public.law/codes/labor_code_section_1720, https://dir.ca.gov/OPRL/coverage/year2020/2019-018.pdf).",
+   "audit_note": "PW citation pass: changed true to unclear; NHTF guidelines only say funds may be subject to state prevailing wage. Projects that also hold MHP or other HCD awards will carry those programs' requirements."
+  }
+ },
+ {
+  "record_id": "de2bd5c89b",
+  "audit_reason": "no_open_round",
+  "county_tag": "statewide",
+  "record": {
+   "level": "state",
+   "jurisdiction": "Statewide",
+   "date_researched": "2026-11-06",
+   "research_pass": "1_state",
+   "county_tag": "statewide",
+   "confidence": "verified",
+   "program_name": "Federal 4% Low-Income Housing Tax Credit (Tax-Exempt Bond Financed)",
+   "administering_agency": "California Tax Credit Allocation Committee (CTCAC), joint application with CDLAC",
+   "funding_type": "tax credit",
+   "typical_award_size": "Non-competitive at CTCAC once CDLAC bond allocation is secured; credit equals roughly 4% of qualified basis annually for 10 years, limited by threshold basis limits. No per-project federal credit cap. Application fee $1,500 CTCAC plus $1,500 CDLAC ($1,700 scattered-site or resyndication).",
+   "per_unit_cap": "None stated; governed by threshold basis limits and CDLAC bond sizing.",
+   "affordability_requirement": "Federal minimum 20% at 50% AMI or 40% at 60% AMI (average income test allowed); CDLAC scoring drives deeper targeting. 55-year regulatory agreement.",
+   "eligible_project_types": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "application_cycle": "annual NOFA",
+   "next_deadline": "No open round as of November 8, 2026. CTCAC has not posted a 2027 application schedule. Joint CDLAC/CTCAC 4% rounds have run three times a year in recent years.",
+   "prevailing_wage_trigger": "false",
+   "layering_notes": "Requires CDLAC private activity bond allocation (bond financing threshold reduced from 50% to 25% of aggregate basis plus land by federal H.R. 1 for bonds issued after 2025). Core stack for larger new construction: 4% credits + CDLAC bonds + state credits (base or enhanced) + HCD MHP or AHSC + CalHFA MIP + local soft funds. Enhanced state credits ($500M program) available only with 4% new construction. Acq/rehab 4% deals can access the 15% state credit set-aside. Cannot combine with 9% credits on the same building. CalHFA bond recycling can substitute for part of the bond allocation but recycled bonds do not generate 4% credits. Prevailing wage is not triggered by the credits or conduit bonds alone, but most state soft sources in the stack (HCD, AHSC) will trigger it; CTCAC gives a 20% basis limit boost for prevailing wage projects.",
+   "source_url": "https://www.treasurer.ca.gov/ctcac/2026/application",
+   "record_id": "de2bd5c89b",
+   "cycle_notes": "Three joint CDLAC/CTCAC 4% rounds per year. 2026 rounds closed: Round 1 due February 3, 2026, Round 2 due May 19, 2026, Round 3 due September 8, 2026 (CTCAC 2026 application page). 2027 round dates not yet posted.",
+   "eligible_project_detail": [
+    "new construction",
+    "acquisition-rehab",
+    "preservation",
+    "supportive housing"
+   ],
+   "next_deadline_date": null,
+   "deadline_check": "no_date",
+   "last_audited": "2026-11-09",
+   "prevailing_wage_basis": "State Building and Construction Trades Council v. Duncan (2008) 162 Cal.App.4th 289, affirming DIR PW 2005-034(A) Woodhaven Manor (https://www.dir.ca.gov/OPRL/coverage/year2006/2005-034(A).pdf), held that allocating low-income housing tax credits is not a payment of public funds under Labor Code 1720(b); DIR PW 2006-001 Horizons at Indio (https://www.dir.ca.gov/OPRL/coverage/year2007/2006-001.pdf) applies this to federal LIHTCs: a tax credit involves no expenditure of public money and is not a 1720(b)(1) payment or a 1720(b)(4) reduced obligation. CTCAC does not itself impose prevailing wage (https://www.treasurer.ca.gov/ctcac/tax). The paired tax-exempt bonds are conduit bonds whose proceeds go through a private trustee and are not public funds under 1720(b) (DIR PW 2006-001, following PW 2004-016). Other public sources in the deal are tested separately."
   }
  }
 ]
