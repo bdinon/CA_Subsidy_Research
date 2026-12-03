@@ -3942,12 +3942,12 @@
       "interim housing"
     ],
     "application_cycle": "annual NOFA",
-    "next_deadline": "No open round as of November 8, 2026. The 2025 New Construction RFP closed December 8, 2025 and was awarded March 3, 2026; the planned acquisition and rehabilitation RFP of about $10,000,000 (announced for early 2026) is not posted on the HCD Current Funding Opportunities page. Join the HCD email list for the next Measure W capital round.",
+    "next_deadline": "No open round as of December 3, 2026. Alameda County HCD and Housing and Homelessness Services scheduled a community information session on Thursday, December 10, 2026 at 2:00 PM (Microsoft Teams) on an anticipated 2027 Home Together Fund Acquisition, Rehabilitation and Preservation RFP covering capital, preservation of existing projects and operating funding for housing units; the RFP itself is not posted on the HCD Current Funding Opportunities page.",
     "prevailing_wage_trigger": "true",
     "layering_notes": "The largest new local source in the state outside Los Angeles: a dedicated $1,400,000,000 homelessness fund with a capital line and, unusually, a 15-year capitalized operating subsidy that lets PSH units pencil without PBVs. Loan terms follow Appendix B of the RFP: 3% simple interest, 59-year term, payments amortized, deferred for ELI special needs projects, or from residual receipts with the general partner allowed up to 50% as an incentive management fee. The RFP requires California prevailing wage even where state law would not. The 2026 awards were sized to make 4% and 9% deals and Homekey+ applications competitive, so the realistic ask is $175,000 to $225,000 per homeless unit as last-in money. The services side of the fund (rental subsidies, flexible housing pool, shelter rates) is run by H&H, not HCD. Sources opened: HCD Measure W page, funding opportunities page, the revised RFP PDF, the July 30, 2025 Board presentation and the Home Together FAQ.",
     "source_url": "https://www.achcd.org/measure-w-home-together-fund/",
     "record_id": "b863cb246a",
-    "cycle_notes": "Competitive RFP rounds issued by Alameda County HCD with H&H. 2025 New Construction RFP released October 27, 2025, revised November 17, 2025, due December 8, 2025 (about $40,000,000; $50,000,000 awarded to 10 projects March 3, 2026). Separate one-time Emergency Stabilization pool ($15,000,000) closed January 12, 2026. HCD stated unallocated funds roll to future rounds and an acquisition-rehab RFP would follow; no release found as of November 8, 2026.",
+    "cycle_notes": "Competitive RFP rounds issued by Alameda County HCD with H&H. 2025 New Construction RFP released October 27, 2025, revised November 17, 2025, due December 8, 2025 (about $40,000,000; $50,000,000 awarded to 10 projects March 3, 2026). Separate one-time Emergency Stabilization pool ($15,000,000) closed January 12, 2026. HCD stated unallocated funds roll to future rounds and an acquisition-rehab RFP would follow; no release found as of November 8, 2026. County email notice (sent December 1, 2026, corrected December 3, 2026) announced the December 10, 2026 information session for the anticipated 2027 Acquisition, Rehabilitation and Preservation RFP; release date, amount and deadline not yet published.",
     "eligible_project_detail": [
       "supportive housing",
       "new construction",
@@ -3958,7 +3958,8 @@
     "deadline_check": "no_date",
     "link_status": "ok",
     "prevailing_wage_basis": "Measure W Home Together Fund 2025 New Construction RFP (revised November 17, 2025), Prevailing Wage section: projects not otherwise subject to federal or state prevailing wage must pay wage rates equivalent to California prevailing wage, with reporting and HCD monitoring. https://www.achcd.org/wp-content/uploads/2025/11/Measure-W-Capital-RFP-v2-redline_111725.pdf",
-    "last_audited": "2026-11-08"
+    "last_audited": "2026-12-03",
+    "audit_note": "Alameda addition December 3, 2026: the HCD Current Funding Opportunities and Measure W pages were read and list no 2027 RFP yet; the information session date comes from the County GovDelivery email, not a web page."
   },
   {
     "level": "county",
@@ -4021,12 +4022,12 @@
       "supportive housing"
     ],
     "application_cycle": "annual NOFA",
-    "next_deadline": "Fall 2026 RFP date not posted as of Nov 6, 2026; HCD's funding opportunities page says the RFP is issued each fall. Unincorporated CDBG applications are due March or April 2027 for FY 2027-28.",
+    "next_deadline": "No open round as of December 3, 2026 for the fall HOME and affordable housing development RFP; HCD's Current Funding Opportunities page lists none. The Urban County CDBG FY 2027-28 Capital Projects RFP (separate record, community facilities and housing rehabilitation) is due January 22, 2027 at 5:00 p.m.",
     "prevailing_wage_trigger": "true",
     "layering_notes": "Federal money is a small share of Alameda County's stack: the Consortium's HOME is a few million dollars a year spread across eight members, so the County's own awards are typically under $1,000,000 and ride on the same fall RFP as Measure A1 and local funds. Davis-Bacon applies at 12 or more HOME-assisted units or 8 or more CDBG-assisted units; state prevailing wage turns on the local or state funds in the deal and the Labor Code 1720(c) exemptions (see prevailing_wage_basis). HCD also administers HOPWA housing for the Oakland area and runs AC Boost, Renew AC and the AC Housing Secure programs from the same department. The County's own FY 2026-27 Action Plan PDF (47MB Consolidated Plan link) was not opened; figures come from the HCD CDBG page, the funding opportunities page and the City of Alameda's draft plan.",
     "source_url": "https://www.achcd.org/community-development-block-grant-cdbg/",
     "record_id": "eb04bd3be6",
-    "cycle_notes": "",
+    "cycle_notes": "Urban County CDBG FY 2027-28 RFPs for Capital Projects (about $2,250,000) and Public Services (up to $250,000) were released December 2, 2026 with applications due January 22, 2027; this replaces the earlier expectation of March or April 2027 CDBG due dates.",
     "eligible_project_detail": [
       "new construction",
       "acquisition-rehab",
@@ -4037,8 +4038,8 @@
     "deadline_check": "no_date",
     "link_status": "ok",
     "prevailing_wage_basis": "HOME: 24 CFR 92.354(a) requires Davis-Bacon wages on construction contracts for housing with 12 or more HOME-assisted units (https://www.law.cornell.edu/cfr/text/24/92.354). CDBG-assisted residential construction triggers Davis-Bacon at 8 or more units. Below those thresholds, federal wage rules do not apply and state prevailing wage depends on Labor Code 1720 project facts.",
-    "audit_note": "Tier 4 spot check Nov 8, 2026: CDBG page confirms Urban County structure and the unincorporated RFP timing (Dec or Jan release, due Mar or Apr, July 1 contracts); funding opportunities page confirms an annual fall affordable housing RFP with mandatory bidders conference and about eight weeks to apply. No fall 2026 development RFP posted yet. The $1,475,257 HOME figure is from the City of Alameda draft plan and was not re-checked. Prevailing wage true is conditional on the HOME 12-unit and CDBG 8-unit thresholds.",
-    "last_audited": "2026-11-09"
+    "audit_note": "Tier 4 spot check Nov 8, 2026: CDBG page confirms Urban County structure and the unincorporated RFP timing (Dec or Jan release, due Mar or Apr, July 1 contracts); funding opportunities page confirms an annual fall affordable housing RFP with mandatory bidders conference and about eight weeks to apply. No fall 2026 development RFP posted yet. The $1,475,257 HOME figure is from the City of Alameda draft plan and was not re-checked. Prevailing wage true is conditional on the HOME 12-unit and CDBG 8-unit thresholds. Alameda addition December 3, 2026: CDBG FY 2027-28 RFP dates read on the HCD Current Funding Opportunities page and the Capital Projects RFP PDF.",
+    "last_audited": "2026-12-03"
   },
   {
     "level": "county",
@@ -5690,7 +5691,7 @@
       "supportive housing"
     ],
     "next_deadline_date": "2026-11-19",
-    "deadline_check": "future_date",
+    "deadline_check": "past_date",
     "link_status": "ok",
     "last_audited": "2026-11-10",
     "prevailing_wage_basis": "Federal rules by name: HOME, 24 CFR 92.354 (law.cornell.edu/cfr/text/24/92.354), Davis-Bacon wages apply when 12 or more units are HOME-assisted; CDBG, Housing and Community Development Act sec. 110 (42 U.S.C. 5310), Davis-Bacon applies to CDBG-financed construction, and for residential property only at 8 or more units. Below those thresholds federal wages do not apply; state prevailing wage may still apply under Labor Code 1720 depending on 1720(c) exemptions (single-family rehab and homebuyer aid are exempt under 1720(c)(5)(C)).",
@@ -5729,7 +5730,7 @@
       "supportive housing"
     ],
     "next_deadline_date": "2026-11-19",
-    "deadline_check": "future_date",
+    "deadline_check": "past_date",
     "link_status": "ok",
     "audit_note": "Nov 9, 2026 spot check: Attachment C shows Genesis (9 units, $1,350,000 IHTF) at about $150,000 per unit, above the $112,000 top of the per-unit range in per_unit_cap, and Vista Lane at about $1,300 per unit; about 15 of 36 loans are under $3 million. Not material to screening. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted. The NOFA lists $9.0M IHTF. Deadline refresh November 11, 2026: reread the HCDS NOFA page and NOFA 2026-03 PDF; applications still due November 19, 2026 at 2:00 pm, with no addendum, extension or cancellation posted.",
     "last_audited": "2026-11-10",
@@ -5768,7 +5769,7 @@
       "supportive housing"
     ],
     "next_deadline_date": "2026-11-19",
-    "deadline_check": "future_date",
+    "deadline_check": "past_date",
     "link_status": "ok",
     "audit_note": "Spot check Nov 9, 2026: NOFA 2026-01 confirms $1.7M CDBG, release June 1, 2026, due July 10, 2026, award November 2026, 80% AMI, 55 years, 3% simple 55-year 50% residual receipts, $720 per unit reserve, 12-month reservation, $4,000 monitoring fee, Davis-Bacon and state prevailing wage (stricter applies), new construction ineligible. HCDS NOFA page shows NOFA 2026-03 (IHTF, HOME, HOME-ARP, CDBG, PLHA) due November 19, 2026 at 2:00 PM. New construction and supportive housing tags reflect the HOME capital NOFA, not the CDBG acquisition-rehab NOFA. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF show $1.8M CDBG, $2.5M HOME and $1.5M HOME-ARP due November 19, 2026 at 2:00 pm with no addenda; FY 2027-28 CDBG public facilities window closed October 30, 2026. Removed the unsourced June 2027 expectation for the next acquisition-rehab NOFA. Deadline refresh November 11, 2026: reread the HCDS NOFA page and NOFA 2026-03 PDF; applications still due November 19, 2026 at 2:00 pm, with no addendum, extension or cancellation posted.",
     "last_audited": "2026-11-10",
@@ -5809,7 +5810,7 @@
       "homeownership"
     ],
     "next_deadline_date": "2026-11-19",
-    "deadline_check": "future_date",
+    "deadline_check": "past_date",
     "link_status": "ok",
     "audit_note": "Spot check Nov 9, 2026: HCD 2024-2028 PLHA NOFA lists San Diego County $1,389,802 and $1,488,682 and $8,686,263 five-year estimate (City of San Diego $4,064,317 and $4,353,481). NOFA 2026-03 lists $1.2M PLHA, due November 19, 2026. Prevailing wage true is uncited (no PLHA or NOFA rule named); add a basis in a PW citation pass. Deadline refresh November 10, 2026: HCDS NOFA page and NOFA 2026-03 PDF still show applications due November 19, 2026 at 2:00 pm (opened October 1, 2026, awards March 2027); no addendum, extension or cancellation is posted. The NOFA lists $1.2M PLHA. Deadline refresh November 11, 2026: reread the HCDS NOFA page and NOFA 2026-03 PDF; applications still due November 19, 2026 at 2:00 pm, with no addendum, extension or cancellation posted.",
     "last_audited": "2026-11-10",
@@ -7506,7 +7507,7 @@
       "operating support for existing supportive housing"
     ],
     "next_deadline_date": "2026-11-20",
-    "deadline_check": "future_date",
+    "deadline_check": "past_date",
     "link_status": "ok",
     "audit_note": "Tier 4: the earlier text gave $2,042,849.90 each for permanent housing rapid rehousing and services on the County and CoC lines; the local NOFA shows $485,967.47 (County) and $519,021.62 (CoC) per permanent housing category, so the $2.04M figure appears to be a regional total. Deadline, eligibility and Housing First terms match. prevailing_wage_trigger false is uncited; HHAP-6 local NOFA funds operations, services, rental assistance and prevention only, with no capital. Deadline refresh November 10, 2026: the County Neighborhood Preservation page still posts the HHAP-6 NOFA and application form with no addendum or extension; the NOFA states applications are due 2:00 pm Friday, November 20, 2026. Deadline refresh November 11, 2026: HHAP-6 application PDF re-read: applications due 2pm Friday, November 20, 2026; Neighborhood Preservation page lists only the application form and public notice, with no addendum or extension.",
     "last_audited": "2026-11-10",
@@ -8286,7 +8287,7 @@
       "affordable ownership"
     ],
     "next_deadline_date": "2026-11-20",
-    "deadline_check": "future_date",
+    "deadline_check": "past_date",
     "link_status": "blocked",
     "prevailing_wage_basis": "Only the general Labor Code 1720(b) definition applies; outcome depends on 1720(c) exemptions and project facts. Local loans can be public funds under 1720(b)(1), (b)(4) or (b)(5), but 1720(c)(5)(E) exempts privately owned residential projects whose only public participation is below-market loans with at least 40% of units restricted for 20 or more years at 80% AMI or below, and 1720(c)(3) exempts de minimis subsidy. The Menlo Park NOFA page and 2026 draft NOFA announcement contain no prevailing wage term. https://california.public.law/codes/labor_code_section_1720",
     "audit_note": "PW citation pass Nov 9, 2026: no program rule found stating prevailing wage applies; changed true to unclear because only the general 1720(b) public-funds definition supports it. Deadline refresh November 10, 2026: NOFA page read; applications still due 5 p.m. Friday, November 20, 2026 on PlanetBids, about $4 million available, no addenda or extension listed. Deadline refresh November 11, 2026: Menlo Park NOFA page (opened via WebFetch) still shows applications due 5 p.m. Friday, November 20, 2026 on PlanetBids, about $4 million available, no addendum or extension; Housing Commission and Council dates still TBD.",
@@ -31485,5 +31486,40 @@
     "record_id": "26bf1848cb",
     "next_deadline_date": null,
     "deadline_check": "no_date"
+  },
+  {
+    "level": "county",
+    "jurisdiction": "Alameda County",
+    "date_researched": "2026-12-03",
+    "research_pass": "2_county",
+    "county_tag": "Alameda",
+    "confidence": "verified",
+    "program_name": "Urban County CDBG FY 2027-28 Capital Projects RFP (community facilities and housing rehabilitation)",
+    "administering_agency": "Alameda County Housing and Community Development Department (HCD); questions to Katie Alducin, katie.alducin@acgov.org; HCDRFP@acgov.org",
+    "funding_type": "grant",
+    "typical_award_size": "Approximately $2,250,000 from FY 2026 and FY 2027 HUD CDBG allocations, one competitive pool ranked by score. Minimum request $50,000 per project, no set maximum; HCD may fund in part or hold funds for a future round. A separate Public Services RFP offers up to $250,000 (requests of $25,000 to $250,000) for programs in Unincorporated Alameda County and is not tracked as a development subsidy.",
+    "per_unit_cap": null,
+    "affordability_requirement": "CDBG national objective of benefit to low and moderate income persons (24 CFR 570.208(a)): area benefit (51% LMI service area), limited clientele (51% LMI participants), or housing (each assisted unit LMI; in rental buildings at least 51% of units LMI at affordable rents). Public facilities with more than $25,000 in CDBG carry a recorded use restriction for at least five years after grant closeout; housing rehabilitation terms (recorded loan, deed restriction, affordability period) are set by HCD.",
+    "eligible_project_types": [
+      "preservation",
+      "other"
+    ],
+    "eligible_project_detail": [
+      "Community centers and neighborhood facilities (top priority)",
+      "Other public facilities and accessibility (ADA) improvements",
+      "Housing rehabilitation (second priority): owner-occupied repair, accessibility modifications and rehabilitation of nonprofit-owned rental housing (multi-unit, matrix code 14B)",
+      "New housing construction is not eligible"
+    ],
+    "application_cycle": "annual NOFA",
+    "cycle_notes": "FY 2027-28 RFP released December 2, 2026. Open to projects in the Alameda County Urban County: Unincorporated Alameda County and the cities of Albany, Dublin, Emeryville, Newark and Piedmont. Eligible applicants: participating cities, 501(c)(3) nonprofits, public agencies, special districts and school districts. Attendance at a mandatory virtual bidders' conference (Public Services December 15, 2026; Capital Projects December 17, 2026, 1:00 to 2:00 p.m., either session satisfies it) is required to receive an ALIGN login. Questions for the FAQ due December 31, 2026; FAQ posted January 8, 2027. Each participating city may name one priority project and the HCD Director one in Unincorporated Alameda County (5-point preference). Awards depend on HUD's FY 2027 allocation, the FY 2027-28 Annual Action Plan and Board of Supervisors approval; contracts follow completed HUD environmental review. Minimum thresholds include SAM.gov registration, two years of similar experience and site control.",
+    "next_deadline": "January 22, 2027 at 5:00 p.m. (applications submitted online through ALIGN; hard copies not accepted).",
+    "prevailing_wage_trigger": "true",
+    "prevailing_wage_basis": "FY 2027-28 CDBG Capital Projects RFP, Section 6.4: Davis-Bacon applies to public facility construction contracts over $2,000 paid in whole or part with CDBG (24 CFR 570.603; 29 CFR Part 5), and to housing rehabilitation only on properties with 8 or more units. https://www.achcd.org/wp-content/uploads/2026/12/FY_2027-28_CDBG_Capital_Projects_RFP_Urban_County-2.pdf",
+    "layering_notes": "Federal CDBG only; relevant to multifamily mainly through rehabilitation of nonprofit-owned rental housing, not new construction. HUD environmental review must finish before any cost is incurred, Section 3 applies above $200,000 in HUD construction funds, and Build America Buy America applies to projects above $250,000 total cost. Small multifamily-adjacent requests compete against community centers, which score higher. The County's separate fall affordable housing development RFP (HOME, A1 and local funds) is a different record.",
+    "source_url": "https://www.achcd.org/wp-content/uploads/2026/12/FY_2027-28_CDBG_Capital_Projects_RFP_Urban_County-2.pdf",
+    "link_status": "ok",
+    "record_id": "08fe540b0f",
+    "next_deadline_date": "2027-01-22",
+    "deadline_check": "future_date"
   }
 ]
