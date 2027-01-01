@@ -1,23 +1,200 @@
 [
- {"record_id": "46ca5946a2", "due": "2026-11-25", "added": "2026-11-15", "check": "Vallejo: November 10, 2026 adoption result for Chapter 16.216 not posted as of November 15. Check CivicClerk (vallejoca.api.civicclerk.com/v1/Meetings) for minutes or action, record the effective date (90 days after final passage), and look for the in-lieu fee resolution."},
- {"record_id": "6f2b1a4e75", "due": "2026-12-01", "added": "2026-11-15", "check": "Fresno: Resolution 2026-280 (ID 26-1506) adopted November 12, 2026 on consent, subject to Mayor's veto. Confirm no veto, minutes final, and any HUD submission or loan pool NOFA."},
- {"record_id": "580a6f688d", "due": "2026-11-18", "added": "2026-11-15", "check": "Sunnyvale: confirm adoption of Ordinance No. 3263-26 (file 26-0886) on the November 17, 2026 consent calendar and the effective date (30 days after adoption), and whether the in-lieu fee resolution ($93 and $46.50 per square foot, file 26-0862) was adopted November 10."},
- {"record_id": "aa68f3b18e", "due": "2026-11-20", "added": "2026-11-15", "check": "Stockton: file 26-1157 (matter 17014) outcome not posted as of November 15, 2026 (minutes draft). Check passed status once November 10 minutes post."},
- {"record_id": "13a9c2c042", "due": "2026-12-08", "added": "2026-11-15", "check": "Contra Costa: FY 2027/28 NOFA, FAQs and Board items through November 17, 2026 name only CDBG, HOME and Measure X. Ask DCD (DCD.Housing@dcd.cccounty.us) whether PLHA is offered this round; also check the technical Q&A on the State and Local Funds page (/8702) around November 25, 2026."},
- {"record_id": "50b4b2ad10", "due": "2026-12-08", "added": "2026-11-15", "check": "Contra Costa: FY 2027/28 NOFA, FAQs and Board items through November 17, 2026 name only CDBG, HOME and Measure X. Ask DCD (DCD.Housing@dcd.cccounty.us) whether the in-lieu fee fund balance is offered this round; also check the technical Q&A on the State and Local Funds page (/8702) around November 25, 2026."},
- {"record_id": "86f8392c92", "due": "2026-12-08", "added": "2026-11-15", "check": "Contra Costa: FY 2027/28 NOFA, FAQs and Board items through November 17, 2026 name only CDBG, HOME and Measure X. Ask DCD (DCD.Housing@dcd.cccounty.us) whether any Summer Lake fund balance (May 2026 award, file 26-2203, used $913,438) is offered this round; also check the technical Q&A on the State and Local Funds page (/8702) around November 25, 2026."},
- {"record_id": "ce5d41a532", "due": "2026-12-15", "added": "2026-11-15", "check": "Manteca: no Zoning Code Update hearing notice as of November 15, 2026 (November 19 Planning Commission cancelled). Check /249, /505 and manteca-ca.granicus.com (view_id=2) for the hearing date; compare adopted 17.72 with the draft."},
- {"record_id": "286b3332af", "due": "2026-12-04", "added": "2026-11-10", "check": "Davis Measure W: certification due December 3, 2026; update the Housing Trust Fund record."},
- {"record_id": "d3c111e44a", "due": "2026-12-04", "added": "2026-11-10", "check": "Davis Measure W: certification due December 3, 2026; update the land dedication record."},
- {"record_id": "dc4482720d", "due": "2026-12-15", "added": "2026-11-10", "check": "SHRA: confirm adoption of the proposed 2027 lending schedule (Round 1 pre-app January 4, full app March 1, 2027) and any 2027 funds-available notice."},
- {"record_id": "3038f76416", "due": "2026-12-15", "added": "2026-11-10", "check": "SHRA bonds: confirm adoption of the proposed 2027 schedule tied to the lending rounds."},
- {"record_id": "e323261aa8", "due": "2027-01-01", "added": "2026-11-11", "check": "Santa Ana RFP 26-004A: PlanetBids addenda were unreadable; confirm the January 11, 2027 proposal deadline still stands."},
- {"record_id": "3b88b743dc", "due": "2027-01-01", "added": "2026-11-10", "check": "Marin ADU and JADU fee waiver expires December 31, 2026; record whether the Board extended it. Official text of the resolution and Chapter 22.22 reduction not yet read."},
- {"record_id": "17ad4295f7", "due": "2027-01-15", "added": "2026-11-15", "check": "Fresno Infill fee waiver: form says not valid for permits after June 30, 2026; no 2026 Council matter extends Article 12-4.16. Read the sunset clause (Ord. 2021-029) on an official host or by Clerk request, and check the FY 2026 impact fee waiver report; set closed/inactive if it ended."},
- {"record_id": "94239692fe", "due": "2027-01-01", "added": "2026-11-10", "check": "Folsom AHL: look for FY 2026-27 fund tables and any NOFA."},
- {"record_id": "1bb263392f", "due": "2027-01-01", "added": "2026-11-10", "check": "Capitola Chapter 18.03 amendment: check for Coastal Commission certification."},
- {"record_id": "5ece3580cf", "due": "2027-02-01", "added": "2026-11-10", "check": "TRPA Phase 3 housing amendments: Governing Board vote expected early 2027."},
- {"record_id": "e0d9c9f1f3", "due": "2027-02-15", "added": "2026-11-15", "check": "Oxnard: no inclusionary update item on Council, Planning Commission or housing committee agendas through November 17, 2026. Check the CivicClerk API (oxnardca.api.civicclerk.com/v1/Events) for a hearing."},
- {"record_id": "26bf1848cb", "due": "2027-01-15", "added": "2026-11-15", "check": "Placer BHSA: Board item for the plan certified June 25, 2026 not found (Legistar placerca pre-July 2026 is test data, agenda PDFs Cloudflare-blocked). Try June 23 or 30 agendas via CAPLACER GovDelivery or the DHCS plan page. Low priority."},
- {"record_id": "4c38ec9433", "due": "2027-01-15", "added": "2026-11-15", "check": "Ready to Build: November 13, 2026 deadline passed, first batch selected early December 2026. Check whether rolling applications continue or a 2027 round is announced."}
+ {
+  "record_id": "46ca5946a2",
+  "due": "2027-02-10",
+  "added": "2026-11-15",
+  "check": "Vallejo: confirm the December 8, 2026 minutes were approved January 5, 2027, read signed Resolution 26-221 N.C. for final in-lieu fee amounts, and look for published fee procedures and any Commercial Linkage Fee draft."
+ },
+ {
+  "record_id": "6f2b1a4e75",
+  "due": "2027-03-01",
+  "added": "2026-11-15",
+  "check": "Fresno: Resolution 2026-280 adopted, minutes final, no veto found. Check whether the Section 108 application went to HUD or was approved, and whether a loan pool NOFA is on PlanetBids or fresno.gov/planning/housing-community-development."
+ },
+ {
+  "record_id": "aa68f3b18e",
+  "due": "2027-02-01",
+  "added": "2026-11-15",
+  "check": "Stockton: file 26-1157 (matter 17014) outcome still not posted as of January 1, 2027 (November 10 minutes draft). Check passed status; if adopted, move $966,154.50 of CDBG from infrastructure to public housing modernization in typical_award_size. Also check for the 2026 Housing NOFA and 2027-28 CDBG/ESG NOFA."
+ },
+ {
+  "record_id": "ce5d41a532",
+  "due": "2027-02-01",
+  "added": "2026-11-15",
+  "check": "Manteca: check the December 17, 2026 Planning Commission vote on file 26-643 and the City Council hearing date (Legistar API client manteca-ca). Compare adopted 17.72 with the December 17 version."
+ },
+ {
+  "record_id": "286b3332af",
+  "due": "2027-03-01",
+  "added": "2026-11-10",
+  "check": "Davis: Measure W certified as passed. Get the Willowgrove development agreement or final Affordable Housing Plan and confirm the Housing Trust Fund amount and timing (press conflicts: $1.8 million or just under $7 million). cityofdavis.org is 403; call (530) 757-5602."
+ },
+ {
+  "record_id": "d3c111e44a",
+  "due": "2027-03-01",
+  "added": "2026-11-10",
+  "check": "Davis: confirm from the final Willowgrove Affordable Housing Plan that units are built on site with a partner developer and no site is offered by the City; confirm the partner."
+ },
+ {
+  "record_id": "e323261aa8",
+  "due": "2027-01-12",
+  "added": "2026-11-11",
+  "check": "Santa Ana RFP 26-004A: confirm whether the January 11, 2027 deadline held and whether the May 3, 2027 round stands (questions due April 5). PlanetBids addenda unreadable and the City site returned 403 on January 1, 2027."
+ },
+ {
+  "record_id": "3b88b743dc",
+  "due": "2027-03-15",
+  "added": "2026-11-10",
+  "check": "Marin ADU and JADU fee waiver delegation lapsed December 31, 2026. Check marincounty.primegov.com agendas for a retroactive extension. Confirm the codified text of Development Code 22.24.030 (fee waiver for income-restricted units, effective December 10, 2026)."
+ },
+ {
+  "record_id": "17ad4295f7",
+  "due": "2027-01-15",
+  "added": "2026-11-15",
+  "check": "Fresno Infill fee waiver: form says not valid for permits after June 30, 2026; no 2026 Council matter extends Article 12-4.16. Read the sunset clause (Ord. 2021-029) on an official host or by Clerk request, and check the FY 2026 impact fee waiver report; set closed/inactive if it ended."
+ },
+ {
+  "record_id": "94239692fe",
+  "due": "2027-02-15",
+  "added": "2026-11-10",
+  "check": "Folsom AHL: check December 8, 2026 minutes on CivicClerk (folsomca.api.civicclerk.com/v1/Meetings/40) for Council's ranking of the NOFA process and the Glenn/Holderness Station RFP, and any NOFA framework."
+ },
+ {
+  "record_id": "5ece3580cf",
+  "due": "2027-02-01",
+  "added": "2026-11-10",
+  "check": "TRPA Phase 3 housing amendments: Governing Board vote expected early 2027."
+ },
+ {
+  "record_id": "e0d9c9f1f3",
+  "due": "2027-02-15",
+  "added": "2026-11-15",
+  "check": "Oxnard: no inclusionary update item on Council, Planning Commission or housing committee agendas through November 17, 2026. Check the CivicClerk API (oxnardca.api.civicclerk.com/v1/Events) for a hearing."
+ },
+ {
+  "record_id": "26bf1848cb",
+  "due": "2027-01-15",
+  "added": "2026-11-15",
+  "check": "Placer BHSA: Board item for the plan certified June 25, 2026 not found (Legistar placerca pre-July 2026 is test data, agenda PDFs Cloudflare-blocked). Try June 23 or 30 agendas via CAPLACER GovDelivery or the DHCS plan page. Low priority."
+ },
+ {
+  "record_id": "4c38ec9433",
+  "due": "2027-01-15",
+  "added": "2026-11-15",
+  "check": "Ready to Build: November 13, 2026 deadline passed, first batch selected early December 2026. Check whether rolling applications continue or a 2027 round is announced."
+ },
+ {
+  "record_id": "b9057c1e22",
+  "due": "2027-04-05",
+  "added": "2027-01-01",
+  "check": "Riverside: confirm HCD redesignation by March 31, 2027 and that the PIP Round 5 application was filed; awards expected June 2027."
+ },
+ {
+  "record_id": "64db10b2dc",
+  "due": "2027-04-01",
+  "added": "2027-01-01",
+  "check": "San Diego County NOFA 2026-03: check March 2027 awards, any waitlist, and any new capital NOFA on the HCDS NOFA page."
+ },
+ {
+  "record_id": "c6334d3f5e",
+  "due": "2027-04-01",
+  "added": "2027-01-01",
+  "check": "San Diego County: NOFA 2026-03 awards (scheduled March 2027) and any new IHTF allocation or NOFA."
+ },
+ {
+  "record_id": "e52ac0a3fc",
+  "due": "2027-04-01",
+  "added": "2027-01-01",
+  "check": "San Diego County: five-year PLHA plan Board action and NOFA 2026-03 PLHA awards."
+ },
+ {
+  "record_id": "6e33f1967b",
+  "due": "2027-05-01",
+  "added": "2027-01-01",
+  "check": "Menlo Park: Council award of the 2026 BMR NOFA."
+ },
+ {
+  "record_id": "62b9f1964d",
+  "due": "2027-02-01",
+  "added": "2027-01-01",
+  "check": "City of Santa Cruz: check HCD's Prohousing tracker and designated list for approval of the reapplication received September 30, 2026."
+ },
+ {
+  "record_id": "c5b437d4e2",
+  "due": "2027-02-01",
+  "added": "2027-01-01",
+  "check": "Santa Ana: confirm whether CDBG public service funding is on a two-year 2026-2028 application (search result only, page blocked), which would mean no winter 2027 round. Correct next_deadline if so."
+ },
+ {
+  "record_id": "4485177ae3",
+  "due": "2027-01-15",
+  "added": "2027-01-01",
+  "check": "CDLAC: record 2027 state ceiling, pool amounts and minimum point thresholds from the January 13, 2027 meeting, and confirm the adopted regulation text (Emerging Developer and HDFC pools)."
+ },
+ {
+  "record_id": "2533f21a4a",
+  "due": "2027-01-27",
+  "added": "2027-01-01",
+  "check": "FHLBank SF: confirm 2027 AHP application materials posted January 26 and the March 9, 2027 deadline stands; record the 2027 funding amount if stated."
+ },
+ {
+  "record_id": "5b634b4d76",
+  "due": "2027-01-28",
+  "added": "2027-01-01",
+  "check": "HDFC Round 1 NOFA: confirm the March 30, 2027 deadline, final amounts by program and any Proposition 1 funds. Apply to 4cdfecda64, 55662b05e1, 7da2b751fe, a31ffd041a and 49093ad37a, and check whether NHTF or VHHP was added."
+ },
+ {
+  "record_id": "c9d0409f83",
+  "due": "2027-01-15",
+  "added": "2027-01-01",
+  "check": "CTCAC January 13, 2027 meeting: record 2027 credit amounts per round including enhanced and farmworker credits. Apply to 5b8681f9c7, 78496bacd8 and 98bceafe96."
+ },
+ {
+  "record_id": "de2bd5c89b",
+  "due": "2027-01-15",
+  "added": "2027-01-01",
+  "check": "CDLAC January 13, 2027 meeting: record the 2027 state ceiling, pools and HDFC pool size, and confirm whether the December 9 rule changes passed."
+ },
+ {
+  "record_id": "a31ffd041a",
+  "due": "2027-02-01",
+  "added": "2027-01-01",
+  "check": "HDFC: 2027 MIP term sheet and per-unit limits."
+ },
+ {
+  "record_id": "4cdfecda64",
+  "due": "2027-04-01",
+  "added": "2027-01-01",
+  "check": "AHSC: SGC guidelines and timeline for the Sustainable Communities component."
+ },
+ {
+  "record_id": "55662b05e1",
+  "due": "2027-02-01",
+  "added": "2027-01-01",
+  "check": "Recheck the prevailing wage basis under HDFC Section 32092 for 55662b05e1, 5b634b4d76, 7da2b751fe and 4cdfecda64; the old guidelines behind 'true' are replaced."
+ },
+ {
+  "record_id": "62fad77d98",
+  "due": "2027-06-15",
+  "added": "2027-01-01",
+  "check": "Contra Costa FY 2027/28 awards: record Board action (expected May to June 2027) for HOME, CDBG-Housing and Measure X; also update fbd2f7b0e8."
+ },
+ {
+  "record_id": "0499866461",
+  "due": "2027-01-05",
+  "added": "2027-01-01",
+  "check": "URGENT, not patched in this run: SHRA County gap financing record still says no open round. shra.org shows pre-applications due January 4, 2027, full applications March 1, 2027, Round 2 July 1 and September 1, 2027. Re-audit from shra.org/multi-family-housing-financing-lending-resources/ and the 2027 schedule and Funds Available PDFs."
+ },
+ {
+  "record_id": "78d879bb89",
+  "due": "2027-01-05",
+  "added": "2027-01-01",
+  "check": "SHRA County bonds record cites only the 2026 schedule; the 2027 SHRA schedule (pre-app January 4, 2027, full app March 1, 2027) applies to bonds paired with an SHRA loan. Re-audit; County Board adoption not checked."
+ },
+ {
+  "record_id": "807f3eff4d",
+  "due": "2027-01-05",
+  "added": "2027-01-01",
+  "check": "URGENT, not patched in this run: San Joaquin Urban County CDBG and HOME record says no open round. The 2027-2028 NOFA is posted on sjchsa.org, applications due January 22, 2027 at 4:00 pm, about $6 million. Re-audit from that NOFA PDF."
+ }
 ]
